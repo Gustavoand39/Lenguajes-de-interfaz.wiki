@@ -2,6 +2,8 @@
 ### Lenguaje ensamblador
 Es un lenguaje de bajo nivel utilizado para programar directamente en el lenguaje máquina de un procesador. El hecho de ser de bajo nivel significa que esta muy de cerca de la forma en que la computadora entiende y ejecuta las instrucciones, lo que permite ser más rápido y eficiente que los lenguajes de alto nivel (Python, Java, JavaScript, Kotlin, etc.), pero también implica que será más difícil de leer y escribir. Por lo general, se utiliza para tareas muy específicas que requieren de un control más preciso y donde la velocidad sea más óptima.
 
+![Programador](https://i.blogs.es/4fbb63/remote/450_1000.webp)
+
 **Características**
 * Control sobre el uso de registros y de la memoria.
 * Capacidad de realizar operaciones aritméticas y lógicas de bajo nivel.
@@ -18,8 +20,6 @@ Es un lenguaje de bajo nivel utilizado para programar directamente en el lenguaj
 **📝 Nota:** Es importante saber que el lenguaje ensamblador es específico para cada arquitectura de procesador, por lo que, intentar ejecutar un código en otro procesador deberá contar con una previa adaptación.
 
 ## 1.2 El procesador y sus registros internos
-![Procesador](https://sites.google.com/site/lgiao2018/_/rsrc/1538115880043/unidad-1/1-2-el-procesador-y-sus-registros-internos/q2.jpg)
-
 ### Componentes principales de una computadora
 * **Unidad Central de Procesamiento (CPU):** Es el cerebro de la computadora, se encarga de ejecutar las instrucciones del software.
 * **RAM (Random Access Memory):** Es la memoria temporal de la computadora donde se almacenan los datos y programas mientras se están utilizando.
@@ -29,6 +29,8 @@ Es un lenguaje de bajo nivel utilizado para programar directamente en el lenguaj
 * **Fuente de poder:** Provee y regula la energía que necesitan los componentes.
 * **Monitor:** Muestra la información en pantalla.
 * **Dispositivos de entrada y salida:** Son los dispositivos usados para lograr la interacción entre el usuario y la computadora.
+
+![Procesador](https://sites.google.com/site/lgiao2018/_/rsrc/1538115880043/unidad-1/1-2-el-procesador-y-sus-registros-internos/q2.jpg)
 
 ### Componentes de la CPU
 1. **Registros:** Son áreas pequeñas de memoria ubicadas dentro de la CPU donde se almacena de manera temporal los datos que están siendo procesados.
@@ -45,9 +47,9 @@ Es un lenguaje de bajo nivel utilizado para programar directamente en el lenguaj
    * Arquitectura x86 (1978-presente)
 
 ## 1.3 La memoria principal (RAM)
-![Memoria RAM](https://images.unsplash.com/photo-1542978709-19c95dc3bc7e?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=774&q=80)
-
 Es un tipo de memoria utilizada para almacenar temporalmente los datos y programas utilizados en un momento dado. Su funcionamiento es muy sencillo: cuando se enciende el equipo, el sistema operativo y los programas se cargan desde el disco duro hacía la RAM, lo que le permite al CPU acceder y procesar los datos de manera rápida. Es importante remarcar que es un tipo de memoria volátil, es decir, al apagar el equipo la información y datos almacenados se perderán, por lo que es necesario guardar los datos en el disco duro u otro almacenamiento externo.
+
+![Memoria RAM](https://images.unsplash.com/photo-1542978709-19c95dc3bc7e?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=774&q=80)
 
 ### Características
 * **Capacidad:** La cual se mide en Gigabytes (GB).
@@ -66,13 +68,13 @@ Es un tipo de memoria utilizada para almacenar temporalmente los datos y program
 * DDR5 y LPDDR5 (versiones más recientes).
 
 ## 1.4 Concepto de interrupciones
-![Interrupciones](http://3.bp.blogspot.com/-Uf0gZhKprrE/UwaR0YsYlkI/AAAAAAAACFA/6ACpSlcC6Lg/s1600/interrupcion1.jpg)
-
 Las interrupciones son unas señales que la CPU recibe para detener temporalmente la ejecución de una tarea para atender otra más urgente. Estas interrupciones podrían ser causadas por diversas razones y fuentes, como el teclado o ratón.
 Cuando se recibe una interrupción, la CPU guarda el estado actual y comienza a ejecutar un programa llamado "Control de interrupciones", este determina la fuente de la interrupción y elige el software adecuado para manejarla.
 Cuando la interrupción ha sido manejada, la CPU regresa al estado anterior y continúa con la ejecución de la tarea interrumpida. Este proceso se realiza de manera muy rápida y esto permite que múltiples tareas sean atendidas simultáneamente.
 
 Las interrupciones permiten al sistema operativo y a los programas responder de manera eficiente y garantizan un mejor uso del tiempo de procesamiento. Sin ellas, un programa o tarea deberá esperar a que un evento sea completado antes de poder continuar, lo que resulta en un rendimiento ineficiente.
+
+![Interrupciones](http://3.bp.blogspot.com/-Uf0gZhKprrE/UwaR0YsYlkI/AAAAAAAACFA/6ACpSlcC6Lg/s1600/interrupcion1.jpg)
 
 ### Tipos de interrupciones
 * **De hardware:** Generadas por dispositivos externos al CPU.
@@ -87,6 +89,10 @@ Es un mecanismo por el cual un programa solicita servicios al sistema operativo,
 
 Cuando un programa necesita un servicio del sistema operativo, hace una llamada a servicios del sistema utilizando una interfaz específica. La llamada a servicios es recibida por la CPU, que a su vez la envía al sistema operativo. El sistema operativo ejecuta el servicio solicitado y luego envía una respuesta al programa que hizo la llamada.
 
+![Llamadas](https://ittlenguajesdeinterfaz.files.wordpress.com/2018/11/img5.png?w=292&h=284)
+
+Las llamadas al sistema comúnmente usan una instrucción especial de la CPU que causa que el procesador transfiera el control a un código privilegiado (generalmente es el núcleo), previamente especificado. Esto permite al código privilegiado especificar donde va a ser conectado, así como el estado del procesador.
+
 Algunos ejemplos de llamadas son:
 * **Open():** Abrir un archivo.
 * **Read():** Leer los datos del archivo.
@@ -94,8 +100,12 @@ Algunos ejemplos de llamadas son:
 * **Fork():** Para crear un proceso hijo.
 * **Execve():** Para ejecutar un programa en el sitema.
 
+![Direccionamientos](https://2.bp.blogspot.com/-Z4eQtSzmI3Q/WMsIbEvsJkI/AAAAAAAAAew/cufWumAApYM0wwv1rQQPIF02vqTcpnJtACLcB/s400/tipos%2Bde%2Bllamadas.jpg)
+
 ## 1.6 Modos de direccionamiento
 Son los diferentes métodos que se utilizan para especificar la ubicación de un dato o dirección en la memoria. Hay varios modos de direccionamiento, y cada uno de ellos define una manera diferente de asignar direcciones a los datos en la memoria.
+
+Diferentes arquitecturas de computadores varían mucho en cuanto al número de modos de direccionamiento que ofrecen desde el hardware. Eliminar los modos de direccionamiento más complejos podría presentar una serie de beneficios, aunque podría requerir de instrucciones adicionales, e incluso de otro registro.
 
 Algunos de los más comunes son:
 1. **Direccionamiento directo:** Asigna un dirección única y fija a cada posición de memoria. Solo se puede acceder a la posición mediante su dirección.
