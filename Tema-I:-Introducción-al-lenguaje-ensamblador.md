@@ -117,7 +117,7 @@ Algunos de los más comunes son:
 ## 1.7 Proceso de ensamblado y ligado
 Consiste en dos etapas principales en la creación de un programa ejecutable a partir de un lenguaje de bajo nivel, como lo es el ensamblador.
 
-1. **Ensamblado:** Es el proceso de traducción de código fuente un formato el cual es el código objeto. Este código contiene instrucciones en lenguaje de máquina y direcciones simbólicas, pero que no está listo para ejecutarse.
+1. **Ensamblado:** Es el proceso de traducción de código fuente a un formato el cual es el código objeto. Este código contiene instrucciones en lenguaje de máquina y direcciones simbólicas, pero que no está listo para ejecutarse.
 Los tipos de ensamblador incluyen:
     * **Ensamblador de bajo nivel:** Trata directamente con el código máquina y es más rápido y eficiente en términos de recursos. Pero requieren de mayor conocimiento y habilidad técnicas para ser usados.
     * **Ensamblador de nivel medio:** Utiliza una sintaxis más cercana al lenguaje de programación de alto nivel, lo que permite escribir una sintaxis más fácil de leer y entender.
