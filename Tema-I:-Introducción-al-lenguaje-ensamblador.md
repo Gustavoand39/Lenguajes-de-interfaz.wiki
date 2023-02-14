@@ -1,4 +1,4 @@
-## 1.1 Importancia de la programación en lenguaje ensamblador
+# 1.1 Importancia de la programación en lenguaje ensamblador
 ### Lenguaje ensamblador
 Es un lenguaje de bajo nivel utilizado para programar directamente en el lenguaje máquina de un procesador. El hecho de ser de bajo nivel significa que está muy de cerca de la forma en que la computadora entiende y ejecuta las instrucciones, lo que permite ser más rápido y eficiente que los lenguajes de alto nivel (Python, Java, JavaScript, Kotlin, etc.), pero también implica que será más difícil de leer y escribir. Por lo general, se utiliza para tareas muy específicas que requieren de un control más preciso y donde la velocidad sea más óptima.
 
@@ -19,7 +19,7 @@ Es un lenguaje de bajo nivel utilizado para programar directamente en el lenguaj
 
 **📝 Nota:** Es importante saber que el lenguaje ensamblador es específico para cada arquitectura de procesador, por lo que, intentar ejecutar un código en otro procesador deberá contar con una previa adaptación.
 
-## 1.2 El procesador y sus registros internos
+# 1.2 El procesador y sus registros internos
 ### Componentes principales de una computadora
 * **Unidad Central de Procesamiento (CPU):** Es el cerebro de la computadora, se encarga de ejecutar las instrucciones del software.
 * **RAM (Random Access Memory):** Es la memoria temporal de la computadora donde se almacenan los datos y programas mientras se están utilizando.
@@ -46,7 +46,7 @@ Es un lenguaje de bajo nivel utilizado para programar directamente en el lenguaj
    * Arquitectura EPIC (1990s-2000s)
    * Arquitectura x86 (1978-presente)
 
-## 1.3 La memoria principal (RAM)
+# 1.3 La memoria principal (RAM)
 Es un tipo de memoria utilizada para almacenar temporalmente los datos y programas utilizados en un momento dado. Su funcionamiento es muy sencillo: cuando se enciende el equipo, el sistema operativo y los programas se cargan desde el disco duro hacía la RAM, lo que le permite al CPU acceder y procesar los datos de manera rápida. Es importante remarcar que es un tipo de memoria volátil, es decir, al apagar el equipo la información y datos almacenados se perderán, por lo que es necesario guardar los datos en el disco duro u otro almacenamiento externo.
 
 ![Memoria RAM](https://images.unsplash.com/photo-1542978709-19c95dc3bc7e?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=774&q=80)
@@ -67,7 +67,7 @@ Es un tipo de memoria utilizada para almacenar temporalmente los datos y program
 * DDR4 (versión más actual y más vendida).
 * DDR5 y LPDDR5 (versiones más recientes).
 
-## 1.4 Concepto de interrupciones
+# 1.4 Concepto de interrupciones
 Las interrupciones son unas señales que la CPU recibe para detener temporalmente la ejecución de una tarea para atender otra más urgente. Estas interrupciones podrían ser causadas por diversas razones y fuentes, como el teclado o ratón.
 Cuando se recibe una interrupción, la CPU guarda el estado actual y comienza a ejecutar un programa llamado "Control de interrupciones", este determina la fuente de la interrupción y elige el software adecuado para manejarla.
 Cuando la interrupción ha sido manejada, la CPU regresa al estado anterior y continúa con la ejecución de la tarea interrumpida. Este proceso se realiza de manera muy rápida y esto permite que múltiples tareas sean atendidas simultáneamente.
@@ -84,7 +84,7 @@ Las interrupciones permiten al sistema operativo y a los programas responder de 
 * **De servicios:** Proporcionan un servicio específico a la CPU.
 * **De tiempo:** Son generadas por un timer interno a la CPU, indican que ha transcurrido un tiempo específico.
 
-## 1.5 Llamadas a servicios del sistema
+# 1.5 Llamadas a servicios del sistema
 Es un mecanismo por el cual un programa solicita servicios al sistema operativo, lo que le permite interactuar con los recursos del sistema y el hardware. Estos servicios pueden incluir acceso a archivos, impresión de información en pantalla, gestión de memoria, gestión de procesos, entre otros.
 
 Cuando un programa necesita un servicio del sistema operativo, hace una llamada a servicios del sistema utilizando una interfaz específica. La llamada a servicios es recibida por la CPU, que a su vez la envía al sistema operativo. El sistema operativo ejecuta el servicio solicitado y luego envía una respuesta al programa que hizo la llamada.
@@ -102,7 +102,7 @@ Algunos ejemplos de llamadas son:
 
 ![Direccionamientos](https://2.bp.blogspot.com/-Z4eQtSzmI3Q/WMsIbEvsJkI/AAAAAAAAAew/cufWumAApYM0wwv1rQQPIF02vqTcpnJtACLcB/s400/tipos%2Bde%2Bllamadas.jpg)
 
-## 1.6 Modos de direccionamiento
+# 1.6 Modos de direccionamiento
 Son los diferentes métodos que se utilizan para especificar la ubicación de un dato o dirección en la memoria. Hay varios modos de direccionamiento, y cada uno de ellos define una manera diferente de asignar direcciones a los datos en la memoria.
 
 Diferentes arquitecturas de computadores varían mucho en cuanto al número de modos de direccionamiento que ofrecen desde el hardware. Eliminar los modos de direccionamiento más complejos podría presentar una serie de beneficios, aunque podría requerir de instrucciones adicionales, e incluso de otro registro.
@@ -114,7 +114,7 @@ Algunos de los más comunes son:
 4. **Direccionamiento absoluto:** Utiliza una dirección fija para acceder a un dato.
 5. **Direccionamiento virtual:** El sistema operativo asigna direcciones virtuales a los programas, en lugar de direcciones físicas en la memoria.
 
-## 1.7 Proceso de ensamblado y ligado
+# 1.7 Proceso de ensamblado y ligado
 Consiste en dos etapas principales en la creación de un programa ejecutable a partir de un lenguaje de bajo nivel, como lo es el ensamblador.
 
 1. **Ensamblado:** Es el proceso de traducción de código fuente a un formato el cual es el código objeto. Este código contiene instrucciones en lenguaje de máquina y direcciones simbólicas, pero que no está listo para ejecutarse.
@@ -128,7 +128,7 @@ Hay dos tipos de ligadores:
     * **Ligadores estáticos:** Crean un archivo ejecutable independiente que contiene todas las secciones y recursos necesarios para su ejecución.
     * **Ligadores dinámicos:** Crean un archivo que depende de bibliotecas externas para su ejecución. Contiene las direcciones de las bibliotecas requeridas, pero no las incluye directamente.
 
-## 1.8 Desplegado de mensajes en el monitor
+# 1.8 Desplegado de mensajes en el monitor
 Todos los gráficos y el texto que se muestran en el monitor se escriben en la RAM de visualización de video, para después enviarlos al monitor mediante el controlador de video. El controlador de video es en sí un microprocesador de propósito especial, que libera a la CPU principal del trabajo de controlar el hardware de video.
 
 Un monitor de pantalla de cristal líquido (LCD) digital directo recibe un flujo de bits digitales directamente desde el controlador de video, y no requiere del barrido de trama.
