@@ -175,3 +175,6 @@ El entorno de Linux puede llegar a ser algo diferente con respecto a Windows, pe
 ### Referencias
 * A., D. (2020, May 2). Visual Studio Code, instala este editor de código abierto en Ubuntu 20.04. Ubunlog. https://ubunlog.com/visual-studio-code-editor-codigo-abierto-ubuntu-20-04/ 
 * Autodidacta, F. (2021, April 23). Instalar NASM y hacer hola mundo en Lubuntu 18.04 [Video]. YouTube. https://www.youtube.com/watch?v=OAIlaq1oiZU&feature=youtu.be
+
+**Documento**:  <br>
+[Practica1 - Configuracion_entorno.pdf](https://github.com/Gustavoand39/Lenguajes-de-interfaz/files/10727816/Practica1.-.Configuracion_entorno.pdf)
