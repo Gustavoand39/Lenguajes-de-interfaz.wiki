@@ -48,3 +48,5 @@ De la señal de las dos palancas, se agregan dos 'caminos' que llevan a otra com
 
 * Enlace al video de youtube donde se muestra el funcionamiento del Medio Sumador: [Medio sumador en Minecraft](https://youtu.be/Yz6LBeFIkPA)
 * Compuerta lógica XOR. (201 C.E., May 5). MecatrónicaLATAM. Retrieved February 23, 2023, obtenido de https://www.mecatronicalatam.com/es/tutoriales/electronica/compuertas-logicas/compuerta-xor/
+* X. (2022, March 17). Circuito de medio sumador y sumador completo | UNIGAL. 🎓 UNIGAL.MX 🎓.
+https://unigal.mx/circuito-de-medio-sumador-y-sumador-completo/
