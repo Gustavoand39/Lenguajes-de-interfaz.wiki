@@ -32,7 +32,8 @@ En este caso se ha realizado cada una de las compuertas lógicas que conformar e
 * 1 compuerta OR.
 
 Con ayuda de dos palancas estaremos ingresando los 1's y 0's dentro de la compuerta, estas activarán el mecanismo dependiendo de los resultados. Por ejemplo, si en la palanca B la activamos, la compuerta NOT invertirá la señal convirtiendo el 1 en un 0 y viceversa, en la siguiente compuerta que es la AND, debe recibir ambas señales de entrada en 1 para que su salida también sea 1 y llegue a la compuerta OR.
-De la señal de las dos palancas, se agregan dos caminos que llevan a otra compuerta AND, de la seña de la palanca A que debe llegar a la otra compuerta AND, igualmente debe pasar por una compuerta OR.
+
+De la señal de las dos palancas, se agregan dos 'caminos' que llevan a otra compuerta AND, de la seña de la palanca A que debe llegar a la otra compuerta AND, igualmente debe pasar por una compuerta OR.
 
 ### Resultados
 <p align="center">
@@ -44,3 +45,6 @@ De la señal de las dos palancas, se agregan dos caminos que llevan a otra compu
 ### Conclusiones
 
 ### Referencias
+
+* Enlace al video de youtube donde se muestra el funcionamiento del Medio Sumador: [Medio sumador en Minecraft](https://youtu.be/Yz6LBeFIkPA)
+* Compuerta lógica XOR. (201 C.E., May 5). MecatrónicaLATAM. Retrieved February 23, 2023, obtenido de https://www.mecatronicalatam.com/es/tutoriales/electronica/compuertas-logicas/compuerta-xor/
