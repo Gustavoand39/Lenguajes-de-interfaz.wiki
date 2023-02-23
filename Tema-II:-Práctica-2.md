@@ -1,4 +1,4 @@
-# Hola Mundo
+# Práctica No. 2 - Hola Mundo
 
 ### RESUMEN
 En la presente práctica se revisa de manera más profundizada como imprimir un “Hola Mundo”, así como revisar línea a línea la ejecución del programa y analizando los registros que son usados para lograr la impresión de la cadena.
