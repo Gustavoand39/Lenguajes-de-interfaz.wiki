@@ -4,6 +4,9 @@
 NASM (Netwide Assembler) es un ensamblador libre y multiplataforma para la arquitectura x86, capaz de generar código ensamblador para diversas plataformas tanto antiguas como modernas.
 
 NASM utiliza la sintaxis de Intel para el lenguaje ensamblador x86. Además, evita características como la generación automática de sobreescritura (override) de segmentos y la relacionada directiva ASSUME utilizada por el MASM y los ensambladores relacionados con él.
+<p align="center">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Netwide_Assembler.svg/800px-Netwide_Assembler.svg.png" width="650">
+</p>
 
 # 2.2 Ciclos numéricos
 
@@ -14,14 +17,45 @@ Algunos ejemplos son los siguientes:
 
 1. **LOOP** <br>
 Este ciclo decrementa el valor del registro contador CX, si el valor contenido en CX es cero, ejecuta la siguiente instrucción. En caso contrario, transfiere el control a la ubicación definida por la etiqueta utilizada al momento de declarar el ciclo.
-<img src=https://user-images.githubusercontent.com/111763968/220796659-db543b87-ac06-4bb8-92a0-c635e8b0c159.png">
 
-2. **FOR** <br>
-Este ciclo consiste en inicializar el registro contador con un valor inicial, luego se realiza una comparación para determinar si se cumple la condición de término. En cada iteración del ciclo, se ejecutan las instrucciones contenidas en el cuerpo del ciclo y se incrementa el valor del registro contador. Si la condición de término no se cumple, el programa salta de nuevo al inicio del ciclo para repetir el proceso.
-3. **WHILE** <br>
-Este ciclo comprueba la condición de término antes de ejecutar el cuerpo del ciclo. Si la condición se cumple, se ejecutan las instrucciones contenidas en el cuerpo del ciclo y el programa salta de nuevo al inicio del ciclo. Si la condición no se cumple, el ciclo se detiene y el programa continúa con la instrucción que sigue al cuerpo del ciclo.
-4. **REPEAT/UNTIL** <br>
-En este ciclo, se ejecutan las instrucciones contenidas en el cuerpo del ciclo al menos una vez, luego se comprueba una condición de término. Si la condición no se cumple, el ciclo vuelve a ejecutarse hasta que se cumpla la condición de término.
+    Un ejemplo sencillo de cómo se puede utilizar el ciclo loop en ensamblador sería para imprimir los números del 1 al 10. El siguiente código utiliza 
+    el registro CX para contar el número de iteraciones, y el ciclo loop se encarga de repetir las instrucciones dentro del bucle hasta que CX llegue a 
+    cero:
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/111763968/220797592-661ab9c2-3a8b-4604-b929-f80eb4cd690f.png" width="650">
+</p>
+
+2. **LOOPE** <br>
+Esta función decrementa el valor del registro contador CX, si el valor contenido en CX es cero y ZF es diferente de uno ejecuta la siguiente instrucción, en caso contrario transfiere el control a la ubicación definida por la etiqueta utilizada al momento de declarar el ciclo.
+
+    En este ejemplo, el programa utiliza la instrucción LOOPE para recorrer el arreglo "números" y sumar sus elementos:
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/111763968/220800309-8380047e-416e-4fd7-aa39-b7ced6689714.png" width="650">
+</p>
+
+3. **LOOPNE:** <br>
+Esta función decrementa el valor del registro contador CX, si el valor contenido en CX es cero y ZF es diferente de cero ejecuta la siguiente instrucción, en caso contrario transfiere el control a la ubicación definida por la etiqueta utilizada al momento de declarar el ciclo, esta es la operación contraria a loope.
+
+    En este ejemplo, el programa utiliza la instrucción LOOPNE para buscar el primer valor cero en el arreglo "arreglo".
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/111763968/220801278-2712e8af-5037-4a76-acce-cd3aca70e660.png" width="650">
+</p>
+
+4. **LOOPZ:** <br>
+Esta función decrementa el valor del registro contador CX, si el valor contenido en CX es cero y ZF es diferente de uno ejecuta la siguiente instrucción, en caso contrario transfiere el control a la ubicación definida por la etiqueta utilizada al momento de declarar el ciclo:
+
+    En este ejemplo, el programa utiliza la instrucción LOOPZ para contar el número de caracteres que coinciden en dos cadenas:
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/111763968/220802594-3ccd8c69-34aa-4294-b129-24d833e65d6e.png" width="650">
+</p>
+
+5. **LOOPNZ:** <br>
+Esta función decrementa el valor del registro contador CX, si el valor contenido en CX es cero y ZF es diferente de cero ejecuta la siguiente instrucción, en caso contrario transfiere el control a la ubicación definida por la etiqueta utilizada al momento de declarar el ciclo, esta es la operación contraria a loopz.
+
+    En este ejemplo, el programa incrementa el valor del registro BX en 1 en cada iteración del ciclo:
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/111763968/220802360-2a3f1b67-ece1-4668-bd93-8a05c891c9e7.png" width="650">
+</p>
 
 📝 **Nota:** Es importante tener en cuenta que la implementación de ciclos numéricos puede variar dependiendo del lenguaje de ensamblador utilizado. La documentación del lenguaje específico debería proporcionar información detallada sobre cómo implementar estos ciclos.
 
@@ -39,9 +73,15 @@ La comparación y prueba son instrucciones especiales con las que cuenta el micr
 
 ### Comparación (CMP)
 Esta instrucción compara los dos valores que se le den como parámetros y modifica las banderas de signo (SF), de cero (ZF) y de acarreo (CF) según sea necesario.
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/111763968/220803901-ae003523-e8d0-48a2-8009-6ef2fd741e51.png" width="650">
+</p>
 
 ### Prueba (TEST)
 Verifica que los valores que se le introduzcan como parámetros sean iguales realizando la operación lógica AND, no almacena ningún resultado, pero modifica banderas según sea necesario.
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/111763968/220804192-e42a489d-1c47-42c9-8bc3-cd71ac63357a.png" width="650">
+</p>
 
 # 2.5 Saltos
 Los saltos son instrucciones que permiten al programador cambiar el orden de ejecución del programa según sea necesario, dentro de ensamblador existen dos tipos de salto principales: **condicionales** e **incondicionales**.
