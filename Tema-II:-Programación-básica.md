@@ -1,5 +1,10 @@
 # 2.1 Ensamblador (y ligador) a utilizar
 
+### NASM
+NASM (Netwide Assembler) es un ensamblador libre y multiplataforma para la arquitectura x86, capaz de generar código ensamblador para diversas plataformas tanto antiguas como modernas.
+
+NASM utiliza la sintaxis de Intel para el lenguaje ensamblador x86. Además, evita características como la generación automática de sobreescritura (override) de segmentos y la relacionada directiva ASSUME utilizada por el MASM y los ensambladores relacionados con él.
+
 # 2.2 Ciclos numéricos
 
 Como en cualquier otro lenguaje de programación, hay ocasiones en las que es necesario hacer que el programa no siga una secuencia lineal, sino que repita varias veces una misma instrucción o bloque de instrucciones antes de continuar con el resto del programa, es para esto que se utilizan los **ciclos**.
@@ -8,7 +13,9 @@ Existen varios tipos de ciclos predefinidos en ensamblador, aunque también se p
 Algunos ejemplos son los siguientes:
 
 1. **LOOP** <br>
-Este ciclo decrementa el valor del registro contador CX, si el valor contenido en CX es cero, ejecuta la siguiente instrucción. En caso contrario, transfiere el control a la ubicación definida por la etiqueta utilizada al momento de declarar el ciclo
+Este ciclo decrementa el valor del registro contador CX, si el valor contenido en CX es cero, ejecuta la siguiente instrucción. En caso contrario, transfiere el control a la ubicación definida por la etiqueta utilizada al momento de declarar el ciclo.
+<img src=https://user-images.githubusercontent.com/111763968/220796659-db543b87-ac06-4bb8-92a0-c635e8b0c159.png">
+
 2. **FOR** <br>
 Este ciclo consiste en inicializar el registro contador con un valor inicial, luego se realiza una comparación para determinar si se cumple la condición de término. En cada iteración del ciclo, se ejecutan las instrucciones contenidas en el cuerpo del ciclo y se incrementa el valor del registro contador. Si la condición de término no se cumple, el programa salta de nuevo al inicio del ciclo para repetir el proceso.
 3. **WHILE** <br>
