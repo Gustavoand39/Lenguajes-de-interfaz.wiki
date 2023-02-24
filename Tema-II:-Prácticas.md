@@ -131,8 +131,10 @@ Esta práctica permite reafirmar los conocimientos obtenidos en la práctica del
 # Práctica No. 3 - Suma en Ensamblador
 
 ### Resumen
+Se realiza la suma de dos números en lenguaje ensamblador haciendo uso de la instrucción '**add**' que nos ayudará...
 
 ### Objetivo
+Obtener el resultado entre la suma de dos números con números enteros y mostrar el resultado en consola. Además, conocer el uso de la instrucción '**add**'.
 
 ### Introducción
 
@@ -145,6 +147,8 @@ Esta práctica permite reafirmar los conocimientos obtenidos en la práctica del
 ### Conclusiones
 
 ### Referencias
+* Programación en lenguaje ensamblador/Primeros conceptos - Wikilibros. (n.d.). https://es.wikibooks.org/wiki/Programaci%C3%B3n_en_lenguaje_ensamblador/Primeros_conceptos
+* Mendoza-Soto, J. L. (2020a, October 30). Instrucciones INC, DEC, ADD y SUB para lenguaje ensamblador en EMU 8086 [Video]. YouTube. https://www.youtube.com/watch?v=hyfbD_PhVc8&feature=youtu.be
 
 <br>
 
