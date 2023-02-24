@@ -4,12 +4,12 @@
 
 # Tema 2 - Programación básica
 * [📒 Apuntes](https://github.com/Gustavoand39/Lenguajes-de-interfaz/wiki/Tema-II:-Programaci%C3%B3n-b%C3%A1sica)
-* [💻 Práctica No. 1 - Medio Sumador](https://github.com/Gustavoand39/Lenguajes-de-interfaz/wiki/Tema-II:-Pr%C3%A1ctica-1)
-* [💻 Práctica No. 2 - Hola Mundo](https://github.com/Gustavoand39/Lenguajes-de-interfaz/wiki/Tema-II:-Pr%C3%A1ctica-2)
-* [💻 Práctica No. 3 - Suma](https://github.com/Gustavoand39/Lenguajes-de-interfaz/wiki/Tema-II:-Pr%C3%A1ctica-3)
-* [💻 Práctica No. 4 - Resta](https://github.com/Gustavoand39/Lenguajes-de-interfaz/wiki/Tema-II:-Pr%C3%A1ctica-4)
-* [💻 Práctica No. 5 - Multiplicación](https://github.com/Gustavoand39/Lenguajes-de-interfaz/wiki/Tema-II:-Pr%C3%A1ctica-5)
-* [💻 Práctica No. 6 - División](https://github.com/Gustavoand39/Lenguajes-de-interfaz/wiki/Tema-II:-Pr%C3%A1ctica-6)
+* [💻 Práctica No. 1 - Medio Sumador](https://github.com/Gustavoand39/Lenguajes-de-interfaz/wiki/Tema-II:-Pr%C3%A1cticas#pr%C3%A1ctica-no-1---medio-sumador-en-minecraft)
+* [💻 Práctica No. 2 - Hola Mundo](https://github.com/Gustavoand39/Lenguajes-de-interfaz/wiki/Tema-II:-Pr%C3%A1cticas#pr%C3%A1ctica-no-2---hola-mundo)
+* [💻 Práctica No. 3 - Suma](https://github.com/Gustavoand39/Lenguajes-de-interfaz/wiki/Tema-II:-Pr%C3%A1cticas#pr%C3%A1ctica-no-3---suma-en-ensamblador)
+* [💻 Práctica No. 4 - Resta](https://github.com/Gustavoand39/Lenguajes-de-interfaz/wiki/Tema-II:-Pr%C3%A1cticas#pr%C3%A1ctica-no-4---resta-en-ensamblador)
+* [💻 Práctica No. 5 - Multiplicación](https://github.com/Gustavoand39/Lenguajes-de-interfaz/wiki/Tema-II:-Pr%C3%A1cticas#pr%C3%A1ctica-no-5---multiplicaci%C3%B3n)
+* [💻 Práctica No. 6 - División](https://github.com/Gustavoand39/Lenguajes-de-interfaz/wiki/Tema-II:-Pr%C3%A1cticas#pr%C3%A1ctica-no-6---divisi%C3%B3n-en-ensamblador)
 
 # Tema 3 - Modularización
 
