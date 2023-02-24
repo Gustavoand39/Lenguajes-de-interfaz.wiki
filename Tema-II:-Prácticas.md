@@ -60,6 +60,7 @@ Hacer es tipo de prácticas relacionadas con el mundo de los videojuegos siempre
 * X. (2022, March 17). Circuito de medio sumador y sumador completo | UNIGAL. 🎓 UNIGAL.MX 🎓. 
 https://unigal.mx/circuito-de-medio-sumador-y-sumador-completo/
 
+<br>
 
 # Práctica No. 2 - Hola Mundo
 
@@ -123,6 +124,7 @@ Esta práctica permite reafirmar los conocimientos obtenidos en la práctica del
 * Programación en lenguaje ensamblador/Primeros conceptos - Wikilibros. (n.d.). https://es.wikibooks.org/wiki/Programaci%C3%B3n_en_lenguaje_ensamblador/Primeros_conceptos
 * Losada, A. (n.d.-b). Explotación de software en arquitecturas x86 (I): Introducción y explotación de buffer overflows. https://blog.softtek.com/es/explotaci%C3%B3n-de-software-en-arquitecturas-x86-i-introducci%C3%B3n-y-explotaci%C3%B3n-de-un-buffer-overflow
 
+<br>
 
 # Práctica No. 3 - Suma en Ensamblador
 
@@ -142,6 +144,7 @@ Esta práctica permite reafirmar los conocimientos obtenidos en la práctica del
 
 ### Referencias
 
+<br>
 
 # Práctica No. 4 - Resta en Ensamblador
 
@@ -161,6 +164,7 @@ Esta práctica permite reafirmar los conocimientos obtenidos en la práctica del
 
 ### Referencias
 
+<br>
 
 # Práctica No. 5 - Multiplicación
 
@@ -219,6 +223,7 @@ Este tipo de prácticas parecen sencillas, pero al tratarse de lenguaje ensambla
 ### Referencias
 * Operadores Aritméticos. (n.d.). http://sistel.xp3.biz/microprocesadores/clases_ejemplos/masm/masm_op_aritmeticos.html
 
+<br>
 
 # Práctica No. 6 - División en Ensamblador
 
@@ -229,6 +234,7 @@ La práctica consiste en dividir dos números y mostrar su resultado en consola.
 Conocer el uso de la palabra div y aprender a realizar divisiones en ensamblador.
 
 ### Introducción
+Esta práctica trata de obtener el resultado de dividir dos números enteros y obtener un resultado para imprimir en consola. Haciendo uso de la palabra **div** para realizar dicha operación.
 
 ### Metodología
 <br>
@@ -255,6 +261,8 @@ Se obtiene la impresión de el resultado de la división entre los números 8 y 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/111763968/221076835-55458a70-9087-45c3-ae62-cccc6db01395.png" width="1000">
 </p>
+
+📝 **Nota:** En la imagen se muestra un '%' que se imprimía cada que ejecutaba el programa, sin importar lo que hiciera siempre se mostraba, pero no influía al resultado final de la práctica.
 
 ### Análisis
 El resultado fue el esperado y se logró sin demasiadas complicaciones. Al final se muestra la impresión en consola del resultado de la división.
