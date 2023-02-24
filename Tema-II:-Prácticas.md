@@ -67,7 +67,7 @@ https://unigal.mx/circuito-de-medio-sumador-y-sumador-completo/
 # Práctica No. 2 - Hola Mundo
 
 ### RESUMEN
-En la presente práctica se revisa de manera más profundizada como imprimir un “Hola Mundo”, así como revisar línea a línea la ejecución del programa y analizando los registros que son usados para lograr la impresión de la cadena.
+En la presente práctica se revisa de manera más profundizada como imprimir un “Hola Mundo”, así como revisar línea a línea la ejecución del programa y analizando los registros que son usados para lograr la impresión de la cadena. Durante esta práctica, se usan instrucciones básicas de ensamblador, uso de interrupciones, definición de secciones y cómo finalizar la ejecución del programa.
 
 ### OBJETIVO
 Aprender de manera sencilla como se programa un simple “Hola Mundo” para comenzar a aprender cómo funcionan los registros y cómo hacer un uso correcto de ellos, así como todo lo que implica relacionado a ello.
