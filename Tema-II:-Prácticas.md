@@ -189,3 +189,21 @@ El código realiza una serie de operaciones matemáticas y luego imprime el resu
 ### Conclusiones
 
 ### Referencias
+
+# Práctica No. 6 - División en Ensamblador
+
+### Resumen
+
+### Objetivo
+
+### Introducción
+
+### Metodología
+
+### Resultados
+
+### Análisis
+
+### Conclusiones
+
+### Referencias
