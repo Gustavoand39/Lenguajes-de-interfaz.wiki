@@ -111,7 +111,7 @@ Se analizará de manera detallada cada línea de ejecución del programa para tr
 
 Obtenemos finalmente una impresión en consola de la cadena de caracteres “Hola Mundo”.
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/111763968/220818875-3ff8287f-0319-416c-b52a-38d041008526.png" width="700">
+  <img src="https://user-images.githubusercontent.com/111763968/220818875-3ff8287f-0319-416c-b52a-38d041008526.png" width="1000">
 </p>
 
 ### ANÁLISIS
