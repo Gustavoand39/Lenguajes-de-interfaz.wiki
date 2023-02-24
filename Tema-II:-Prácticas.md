@@ -7,9 +7,10 @@ Se ha realizado una compuerta lógica donde se han aplicado los conocimientos b�
 Conocer el funcionamiento de las compuertas lógicas básicas haciendo un Medio Sumador dentro del videojuego Minecraft.
 
 ### Introducción
-
+Se explicará el funcionamiento del Medio Sumador con un ejemplo realizado dentro de un videojuego, aplicando los conocimientos básicos de las compuertas lógicas, ya que este hacer uso de las compuertas AND, NOT y OR, por lo que se deberán implementar y para comprobar el funcionamiento del Sumador se comprobarán los resultados con su tabla de verdad.
 
 ### Metodología
+<br>
 
 **Compuerta AND**
 <p align="center">
@@ -26,29 +27,37 @@ Conocer el funcionamiento de las compuertas lógicas básicas haciendo un Medio 
   <img src="https://user-images.githubusercontent.com/111763968/221004687-ead25346-a0e9-4a52-90a8-f575cf4aa522.png" width="700">
 </p>
 
-En este caso se ha realizado cada una de las compuertas lógicas que conformar el medio sumador. Este incluye:
+En este caso, se ha realizado cada una de las compuertas lógicas que conformar el medio sumador. Este incluye:
 * 2 compuertas NOT.
 * 3 compuertas AND.
 * 1 compuerta OR.
 
-Con ayuda de dos palancas estaremos ingresando los 1's y 0's dentro de la compuerta, estas activarán el mecanismo dependiendo de los resultados. Por ejemplo, si en la palanca B la activamos, la compuerta NOT invertirá la señal convirtiendo el 1 en un 0 y viceversa, en la siguiente compuerta que es la AND, debe recibir ambas señales de entrada en 1 para que su salida también sea 1 y llegue a la compuerta OR.
+Con ayuda de dos palancas estaremos ingresando los 1's y 0's dentro de la compuerta, estas activarán el mecanismo y mostrarán los resultados de 'sum' y 'carry'. Por ejemplo, si en la palanca B la activamos, la compuerta NOT invertirá la señal convirtiendo el 1 en un 0 y viceversa. La siguiente compuerta que es la AND, debe recibir ambas señales de entrada en 1 para que su salida también sea 1 y llegue a la compuerta OR. En cuanto a la compuerta OR, su salida será de 1 cuando al menos una de sus entradas sea 1.
 
-De la señal de las dos palancas, se agregan dos 'caminos' que llevan a otra compuerta AND, de la seña de la palanca A que debe llegar a la otra compuerta AND, igualmente debe pasar por una compuerta OR.
+Conociendo lo anterior, un medio sumador es un circuito lógico digital que realiza la suma binaria de dos bits (1's y 0's). Este circuito consta de dos entradas (A y B) y dos salidas (S y C). La salida S corresponde al resultado de la suma de los dos bits de entrada, mientras que la salida C representa el acarreo generado por la suma de los dos bits de entrada.
+
+El funcionamiento del medio sumador es sencillo. Cuando ambos bits de entrada son 0, tanto S como C serán 0. Si ambos bits son 1, S será 0 y C será 1. Si uno de los bits es 0 y el otro es 1, S será 1 y C será 0.
+
+De esta manera, así es como funciona el Medio Sumador explicado de manera muy sencilla. En las referencias de esta práctica se puede encontrar el link de YouTube donde se muestra el funcionamiento del Sumador.
 
 ### Resultados
+<br>
+
+**Vista aérea del mecanismo**
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/111763968/221007454-39f0bc06-2481-4242-8eed-2f832c672d6f.png" width="700">
+  <img src="https://user-images.githubusercontent.com/111763968/221007454-39f0bc06-2481-4242-8eed-2f832c672d6f.png" width="1000">
 </p>
 
 ### Análisis
+La práctica se realizó con éxito, comparando los resultados al ejecutar el mecanismo dentro del videojuego se puede confirmar que la tabla de verdad del Medio Sumador y los vistos del mecanismo, podemos corroborar que funciona a la perfección. Por lo tanto, el uso de las compuertas lógicas en esta prácticas son correctas.
 
 ### Conclusiones
+Hacer es tipo de prácticas relacionadas con el mundo de los videojuegos siempre es algo grandioso desde mi punto de vista, ya que de esta manera podemos juntar el aprendizaje con algo que disfrutamos, como lo es el jugar videojuegos. Realizar esta práctica hizo reafirmar mis conocimientos en el funcionamiento de las compuertas lógicas y no fue una práctica para nada difícil de realizar, para mí fue divertida.
 
 ### Referencias
-
-* Enlace al video de youtube donde se muestra el funcionamiento del Medio Sumador: [Medio sumador en Minecraft](https://youtu.be/Yz6LBeFIkPA)
+* Enlace al video de YouTube donde se muestra el funcionamiento del Medio Sumador: [Medio sumador en Minecraft](https://youtu.be/Yz6LBeFIkPA)
 * Compuerta lógica XOR. (201 C.E., May 5). MecatrónicaLATAM. Retrieved February 23, 2023, obtenido de https://www.mecatronicalatam.com/es/tutoriales/electronica/compuertas-logicas/compuerta-xor/
-* X. (2022, March 17). Circuito de medio sumador y sumador completo | UNIGAL. 🎓 UNIGAL.MX 🎓.
+* X. (2022, March 17). Circuito de medio sumador y sumador completo | UNIGAL. 🎓 UNIGAL.MX 🎓. 
 https://unigal.mx/circuito-de-medio-sumador-y-sumador-completo/
 
 # Práctica No. 2 - Hola Mundo
@@ -70,35 +79,35 @@ Se analizará de manera detallada cada línea de ejecución del programa para tr
 </p>
 
 **Section .data**
+* En esta sección estaremos indicando que aquí comenzaremos a definir la sección de datos, todo lo que escribamos después de esta línea, pertenecerá a esta sección. Básicamente es una sección que se usa para almacenar datos y variables.
 
-En esta sección estaremos indicando que aquí comenzaremos a definir la sección de datos, todo lo que escribamos después de esta línea, pertenecerá a esta sección. Básicamente es una sección que se usa para almacenar datos y variables.
-
-En la siguiente línea estaremos declarando una cadena de caracteres y el nombre con el que haremos referencia a dicha cadena será el de ‘mensaje’. Con la palabra ‘**db**’ estaremos haciendo uso de una directiva usada para declarar datos de tipo cadena de caracteres. El numero 10 indica un salto de línea al final de la cadena y con el numero 0 indicamos el final de dicha cadena.
+* En la siguiente línea estaremos declarando una cadena de caracteres y el nombre con el que haremos referencia a dicha cadena será el de ‘mensaje’. Con la palabra ‘**db**’ estaremos haciendo uso de una directiva usada para declarar datos de tipo cadena de caracteres. El numero 10 indica un salto de línea al final de la cadena y con el numero 0 indicamos el final de dicha cadena.
 
 **Section .text**
 
-En esta sección es donde se encontrará todo nuestro código principal de nuestro programa.
+* En esta sección es donde se encontrará todo nuestro código principal de nuestro programa.
 
-La línea ‘**global _start**’ estaremos indicando el punto inicial donde nuestro programa comenzará. La palabra ‘global’ permite que una etiqueta sea visible y accesible desde cualquier parte del código.
+* La línea ‘**global _start**’ estaremos indicando el punto inicial donde nuestro programa comenzará. La palabra ‘global’ permite que una etiqueta sea visible y accesible desde cualquier parte del código.
 
-La línea ‘**mov eax, 4**’ indica que estamos haciendo una llamada al sistema para poder hacer uso de la función ‘write’. En cuanto al registro ‘**eax**’, normalmente se usa como acumulador para operaciones aritméticas y lógicas. Y para la palabra ‘mov’, es usada para poder mover los datos entre los registros y la memoria.
+* La línea ‘**mov eax, 4**’ indica que estamos haciendo una llamada al sistema para poder hacer uso de la función ‘write’. En cuanto al registro ‘**eax**’, normalmente se usa como acumulador para operaciones aritméticas y lógicas. Y para la palabra ‘mov’, es usada para poder mover los datos entre los registros y la memoria.
 
-La línea ‘mov ebx, 1’ puede significar que el programa puede usar ese valor para realizar operaciones posteriores en el registro.
+* La línea ‘mov ebx, 1’ puede significar que el programa puede usar ese valor para realizar operaciones posteriores en el registro.
 
-En la línea ‘mov ebx, mensaje’ estamos pasando la cadena de caracteres a la función write.
+* En la línea ‘mov ebx, mensaje’ estamos pasando la cadena de caracteres a la función write.
 
-La línea siguiente ‘mov edx, 13’ estaremos indicando la longitud que tendrá dicha cadena.
+* La línea siguiente ‘mov edx, 13’ estaremos indicando la longitud que tendrá dicha cadena.
 
-Para realizar una interrupción haremos uso de la línea ‘int 0x80’. La palabra ‘int’ significa interrupción.
+* Para realizar una interrupción haremos uso de la línea ‘int 0x80’. La palabra ‘int’ significa interrupción.
 
-La línea ‘mov eax, 1’ especifica que estamos haciendo una llamada al sistema para hacer uso de la función ‘exit’.
+* La línea ‘mov eax, 1’ especifica que estamos haciendo una llamada al sistema para hacer uso de la función ‘exit’.
 
-‘xor ebx, ebx’ permite establecer un registro en cero de manera eficiente. Esto indica que el programa se ejecutó de manera eficiente y no surgieron problemas.
+* ‘xor ebx, ebx’ permite establecer un registro en cero de manera eficiente. Esto indica que el programa se ejecutó de manera eficiente y no surgieron problemas.
 
-Finalmente realizamos otra interrupción, pero esta vez para terminar la ejecución del programa.
+* Finalmente realizamos otra interrupción, pero esta vez para terminar la ejecución del programa.
 
 ### RESULTADOS
-Corresponde a los datos obtenidos experimentalmente y tratados estadísticamente. Lo ideal es que utilices tablas para organizar y resumir.
+
+Obtenemos finalmente una impresión en consola de la cadena de caracteres “Hola Mundo”.
 <p align="center">
   <img src="https://user-images.githubusercontent.com/111763968/220818875-3ff8287f-0319-416c-b52a-38d041008526.png" width="700">
 </p>
@@ -108,7 +117,7 @@ Obtenemos finalmente una impresión en consola de la cadena de caracteres “Hol
 Los resultados fueron los esperados y el poder realizar esta práctica hará que los conocimientos obtenidos sean reforzados de mejor manera.
 
 ### CONCLUSIONES
-Esta práctica permite reafirmar los conocimientos obtenidos en la práctica del Tema I y conocer mucho mejor qué es lo que hemos hecho para lograr dicho resultado. Estoy casi seguro que esto me permitió sentar las bases básicas para conocer el mundo del lenguaje ensamblador, haciendo posible entender el código muy fácil y sin complicaciones
+Esta práctica permite reafirmar los conocimientos obtenidos en la práctica del Tema I y conocer mucho mejor qué es lo que hemos hecho para lograr dicho resultado. Esta práctica permite conocer de mejor manera el funcionamiento del lenguaje ensamblador y como estaremos trabajando con él, aunque esto solo fue una vista muy básica.
 
 ### REFERENCIAS
 * Programación en lenguaje ensamblador/Primeros conceptos - Wikilibros. (n.d.). https://es.wikibooks.org/wiki/Programaci%C3%B3n_en_lenguaje_ensamblador/Primeros_conceptos
@@ -159,7 +168,7 @@ En este trabajo se realiza la multiplicación entre dos números, obteniendo as�
 Comprender como obtener el resultado entre dos números que son multiplicados, así como, saber un poco el funcionamiento de la palabra '**mul**' y sus características.
 
 ### Introducción
-
+Al igual que en prácticas anteriores en este tema, se realizará un programa donde se multipliquen dos números, se obtenga el resultado de dicha multiplicación y se muestre en consola.
 
 ### Metodología
 
@@ -167,6 +176,13 @@ Comprender como obtener el resultado entre dos números que son multiplicados, a
 <p align="center">
   <img src="https://user-images.githubusercontent.com/111763968/220955640-1d658348-fc52-4870-b03c-4b692df4c23c.png" width="700">
 </p>
+
+**Uso de la palabra 'mul'**
+
+La palabra mul en ensamblador es una instrucción que se utiliza para realizar la multiplicación de dos números enteros sin signo.
+La sintaxis de la instrucción varía según la arquitectura de la CPU, pero en general toma uno o más operandos y multiplica su contenido, almacenando el resultado en un registro específico.
+
+**Explicación**
 
 El código realiza una serie de operaciones matemáticas y luego imprime el resultado en consola. A continuación, se explicará el código línea por línea:
 
@@ -178,17 +194,27 @@ El código realiza una serie de operaciones matemáticas y luego imprime el resu
 * Ahora llamaremos la función del sistema de escritura 'write' con las siguientes líneas:
     * **EAX = 4:** Código de llamada del sistema para la función 'write'.
     * **EBX = 1:** Descriptor de archivo para la salida estándar.
-    * **ECX:** La dirección de la palabra resultado.
+    * **ECX** La dirección de la palabra resultado.
     * Finalmente realiza una interrupción para salir.
 * Después de imprimir el resultado, se realiza una llamada del sistema para 'exit' y poder salir del programa.
 
 ### Resultados
 
+Se obtiene el resultado de imprimir dos números 3 entre sí, dicho resultado es de 9 y es el mostrado en la captura siguiente:
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/111763968/221066659-36b53e5e-29b7-4781-ac7e-84a390f5e940.png" width="1000">
+</p>
+
+📝 **Nota:** En la imagen se muestra un '%' que se imprimía cada que ejecutaba el programa, sin importar lo que hiciera siempre se mostraba, pero no influía al resultado final de la práctica.
+
 ### Análisis
+Realizar esta práctica fue sencilla ya que no requería de demasiada lógica de programación y los resultados fueron los esperados sin ningún contratiempo.
 
 ### Conclusiones
+Este tipo de prácticas parecen sencillas, pero al tratarse de lenguaje ensamblador nos podemos dar cuenta que hasta la línea más simple de programar en otros lenguajes se puede tornar complicada. Pero siempre se pueden superar los contratiempos que surjan.
 
 ### Referencias
+* Operadores Aritméticos. (n.d.). http://sistel.xp3.biz/microprocesadores/clases_ejemplos/masm/masm_op_aritmeticos.html
 
 # Práctica No. 6 - División en Ensamblador
 
