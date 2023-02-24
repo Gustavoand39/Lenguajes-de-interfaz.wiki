@@ -111,13 +111,12 @@ Obtenemos finalmente una impresión en consola de la cadena de caracteres “Hol
 <p align="center">
   <img src="https://user-images.githubusercontent.com/111763968/220818875-3ff8287f-0319-416c-b52a-38d041008526.png" width="700">
 </p>
-Obtenemos finalmente una impresión en consola de la cadena de caracteres “Hola Mundo”.
 
 ### ANÁLISIS
 Los resultados fueron los esperados y el poder realizar esta práctica hará que los conocimientos obtenidos sean reforzados de mejor manera.
 
 ### CONCLUSIONES
-Esta práctica permite reafirmar los conocimientos obtenidos en la práctica del Tema I y conocer mucho mejor qué es lo que hemos hecho para lograr dicho resultado. Esta práctica permite conocer de mejor manera el funcionamiento del lenguaje ensamblador y como estaremos trabajando con él, aunque esto solo fue una vista muy básica.
+Esta práctica permite reafirmar los conocimientos obtenidos en la práctica del Tema I y conocer mucho mejor qué es lo que hemos hecho para lograr dicho resultado. Esta práctica permite conocer de mejor manera el funcionamiento del lenguaje ensamblador y como estaremos trabajando con él, aunque esto solo fue una vista muy básica pero no, por tanto, menos útil.
 
 ### REFERENCIAS
 * Programación en lenguaje ensamblador/Primeros conceptos - Wikilibros. (n.d.). https://es.wikibooks.org/wiki/Programaci%C3%B3n_en_lenguaje_ensamblador/Primeros_conceptos
@@ -219,17 +218,45 @@ Este tipo de prácticas parecen sencillas, pero al tratarse de lenguaje ensambla
 # Práctica No. 6 - División en Ensamblador
 
 ### Resumen
+La práctica consiste en dividir dos números y mostrar su resultado en consola. Similar a las prácticas vistas anteriormente.
 
 ### Objetivo
+Conocer el uso de la palabra div y aprender a realizar divisiones en ensamblador.
 
 ### Introducción
 
 ### Metodología
+<br>
+
+**Código**
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/111763968/221072903-710d3621-bd2b-4f77-aed9-ff5ed6eba904.png" width="700">
+</p>
+
+**Uso de la palabra 'div'**
+La palabra "div" es una instrucción de lenguaje ensamblador que se utiliza para realizar operaciones de división en una computadora. Además, cabe destacar que la operación "div" en lenguaje ensamblador tiene un uso limitado ya que los cocientes que se pueden almacenar son muy pequeños. Además, al realizar una división, es necesario verificar que el divisor no sea cero para evitar errores en la ejecución del programa
+
+**Explicación**
+* La sección **.bss** se utiliza para reservar espacio en memoria para la variable 'resultado'.
+* En la sección **.text** se declara el punto de entrada del programa con **_start** y se inicializan los registros BX, DX y AX como los valores 2, 0 y 8, respectivamente.
+* Se realiza la división de AX entre BX utilizando la instrucción **div**.
+* Al valor almacenado en AX se le suma 48, lo que convierte el resultado en su representación ASCII correspondiente.
+* Luego se mueve el valor resultante a la variable **resultado**.
+* Se utilizan las instrucciones de interrupción del sistema para imprimir el valor de **resultado** en pantalla y para finalizar la ejecución del programa.
 
 ### Resultados
 
+Se obtiene la impresión de el resultado de la división entre los números 8 y 2, dando como resultado un 4 impreso en consola.
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/111763968/221076835-55458a70-9087-45c3-ae62-cccc6db01395.png" width="1000">
+</p>
+
 ### Análisis
+El resultado fue el esperado y se logró sin demasiadas complicaciones. Al final se muestra la impresión en consola del resultado de la división.
 
 ### Conclusiones
+Es una operación sencilla y sin complicaciones si solamente se requiere de realizar la división de dos números enteros y obtener un resultado entero. Para trabajar con números decimales el código se podría complicar un poco más de lo normal. Pero después de todo, el desarrollo de la práctica cumplió con sus objetivos.
 
 ### Referencias
+* División en lenguaje ensamblador. (2013, July 22). Cursos Gratis. https://conocimientosweb.net/dcmt/ficha19682.html
+* ¿Como dividir en lenguaje ensamblador? (2018b, December 27). Stack Overflow En Español. https://es.stackoverflow.com/questions/225866/como-dividir-en-lenguaje-ensamblador
