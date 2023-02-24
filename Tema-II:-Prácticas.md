@@ -43,6 +43,8 @@ De esta manera, así es como funciona el Medio Sumador explicado de manera muy s
 ### Resultados
 <br>
 
+El resultado de la práctica fue satisfactorio, pudiendo completar el mecanismo con cada una de las compuertas que conforma la compuerta del Medio Sumador. Se puede observar cada compuerta que lo conforma en la siguiente imagen, así como el mecanismo en general:
+
 **Vista aérea del mecanismo**
 <p align="center">
   <img src="https://user-images.githubusercontent.com/111763968/221007454-39f0bc06-2481-4242-8eed-2f832c672d6f.png" width="1000">
