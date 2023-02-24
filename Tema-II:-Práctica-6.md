@@ -1,1 +1,0 @@
-# Práctica No. 6 - División en Ensamblador
