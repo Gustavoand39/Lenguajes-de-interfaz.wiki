@@ -322,6 +322,7 @@ Esta práctica trata de obtener el resultado de dividir dos números enteros y o
 </p>
 
 **div**
+
 La palabra "div" es una instrucción de lenguaje ensamblador que se utiliza para realizar operaciones de división en una computadora. Además, cabe destacar que la operación "div" en lenguaje ensamblador tiene un uso limitado ya que los cocientes que se pueden almacenar son muy pequeños. Además, al realizar una división, es necesario verificar que el divisor no sea cero para evitar errores en la ejecución del programa
 
 **Explicación**
