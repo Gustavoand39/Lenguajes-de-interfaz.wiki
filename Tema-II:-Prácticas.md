@@ -7,7 +7,7 @@ Se ha realizado una compuerta lógica donde se han aplicado los conocimientos b�
 Conocer el funcionamiento de las compuertas lógicas básicas haciendo un Medio Sumador dentro del videojuego Minecraft.
 
 ### Introducción
-Se explicará el funcionamiento del Medio Sumador con un ejemplo realizado dentro de un videojuego, aplicando los conocimientos básicos de las compuertas lógicas, ya que este hace uso de las compuertas AND, NOT y OR, por lo que se deberán implementar y para comprobar el funcionamiento del Sumador se comprobarán los resultados con su tabla de verdad.
+Se explicará el funcionamiento del Medio Sumador con un ejemplo realizado dentro de un videojuego, aplicando los conocimientos básicos de las compuertas lógicas, ya que este hace uso de las compuertas AND, NOT y OR, por lo que se deberán implementar y para comprobar el funcionamiento del Sumador se comprobarán los resultados obtenidos con los de su tabla de verdad.
 
 ### Metodología
 <br>
@@ -27,7 +27,7 @@ Se explicará el funcionamiento del Medio Sumador con un ejemplo realizado dentr
   <img src="https://user-images.githubusercontent.com/111763968/221004687-ead25346-a0e9-4a52-90a8-f575cf4aa522.png" width="700">
 </p>
 
-En este caso, se ha realizado cada una de las compuertas lógicas que conformar el medio sumador. Este incluye:
+En este caso, se ha realizado cada una de las compuertas lógicas que conforman el medio sumador. Este incluye:
 * 2 compuertas NOT.
 * 3 compuertas AND.
 * 1 compuerta OR.
