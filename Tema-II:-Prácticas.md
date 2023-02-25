@@ -131,7 +131,7 @@ Esta práctica permite reafirmar los conocimientos obtenidos en la práctica del
 # Práctica No. 3 - Suma en Ensamblador
 
 ### Resumen
-Se realiza la suma de dos números en lenguaje ensamblador haciendo uso de la instrucción '**add**' que nos ayudará...
+Se realiza la suma de dos números en lenguaje ensamblador haciendo uso de la instrucción '**add**' que nos ayudará a obtener el resultado de dicha suma. Conociendo cada vez más nuevas operaciones que podemos realizar en lenguaje ensamblador.
 
 ### Objetivo
 Obtener el resultado entre la suma de dos números con números enteros y mostrar el resultado en consola. Además, conocer el uso de la instrucción '**add**'.
