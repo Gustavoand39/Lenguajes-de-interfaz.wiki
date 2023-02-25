@@ -137,14 +137,49 @@ Se realiza la suma de dos números en lenguaje ensamblador haciendo uso de la in
 Obtener el resultado entre la suma de dos números con números enteros y mostrar el resultado en consola. Además, conocer el uso de la instrucción '**add**'.
 
 ### Introducción
+En esta práctica estaremos comenzando con las operaciones básicas que se pueden hacer en lenguaje ensamblador, en este caso, se realizará la suma de dos números y obtendremos dicho resultado, el cual será impreso en la salida de consola del sistema. Una práctica sencilla, pero que tiene su grado de dificultad según el resultado que nos propongamos a obtener.
 
 ### Metodología
+<br>
+
+**Código**
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/111763968/221327903-d8a3f143-47d5-4261-b8c2-b260d47fdcd6.png" width="700">
+</p>
+
+**add**
+Es utilizada para realizar la suma entre dos operandos y almacenar el resultado en el primer operando.
+
+**Section .data**
+* Esta sección la utilizamos para declarar variables y datos. En este ejemplo, solo se define la variable llamada 'resultado', que es un byte (db) que contiene un valor inicial de '0'.
+* Los caracteres seguidos son especiales (10 y 13) que representan un salto de línea y un retorno de carro respectivamente.
+
+**Section .text**
+* Es donde se encontrará el código principal del programa. Aquí definimos la función '_start' que es donde estará la entrada al programa.
+* La primera parte del código consiste en realizar la suma de dos números (2 y 3) utilizando las instrucciones de 'mov' y 'add' con sus respectivos registros.
+* Luego se suma el valor de 48 al resultado de la suma para obtener el valor ASCII correspondiente a dicho resultado.
+* Se almacena el valor en la variable 'resultado'.
+* Se hace uso de la función 'write' del sistema operativo para poder imprimir el contenido de la variable 'resultado'.
+    * Se hace uso de los valores 4, 1 y 1 en los registros 'eax', 'ebx' y 'edx' respectivamente, y se carga la dirección de memoria de la variable 'resultado' en el registro 'ecx'.
+* La instrucción 'int 0x80' se utiliza para llamar la función 'write'.
+* Finalmente, se termina el programa haciendo uso de la función 'exit' del sistema operativo.
+* Se cargan los valores 1 y 0 en los registros 'eax' y 'ebx'.
+* Se llama la función 'exit' para finalizar el programa.
 
 ### Resultados
 
+Los resultados son los esperados, logrando la impresión en consola del resultado producto de sumar dos números enteros. La instrucción de 'add' es muy sencilla de comprender y no es una práctica que requiera de demasiada habilidad y comprensión. Por lo tanto, la conclusión de esta práctica fue exitosa.
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/111763968/221327959-4ff9147a-de07-405b-a329-57267e44b926.png" width="1000">
+</p>
+
+📝 **Nota:** En la imagen se muestra un '%' que se imprimía cada que ejecutaba el programa, sin importar lo que hiciera siempre se mostraba, pero no influía al resultado final de la práctica.
+
 ### Análisis
+La práctica concluyó de buena manera y se presentaron los resultados esperados en primera instancia. Al querer realizar que la el resultado de la suma soportará dos dígitos en lugar de uno fue algo más complicado de realizar, pero como introducción a las operaciones matemáticas fue una buena práctica para entender su funcionamiento en este lenguaje.
 
 ### Conclusiones
+Es un programa muy sencillo de realizar y su vez complicado por la intención de querer soportar más dígitos en los resultados, ya que su complejidad radica en tener que convertir el resultado a su representación en ASCII, esto será en mi opinión, la parte más difícil de código. Pero a su vez, te hace reflexionar en su solución, cosa que en otros lenguajes no sucede, siendo mucho más fácil de resolver este de problemáticas.
 
 ### Referencias
 * Programación en lenguaje ensamblador/Primeros conceptos - Wikilibros. (n.d.). https://es.wikibooks.org/wiki/Programaci%C3%B3n_en_lenguaje_ensamblador/Primeros_conceptos
@@ -155,20 +190,56 @@ Obtener el resultado entre la suma de dos números con números enteros y mostra
 # Práctica No. 4 - Resta en Ensamblador
 
 ### Resumen
+Práctica donde se realizará la operación de una resta entre dos números enteros y su resultado será impreso en la consola del sistema. Conociendo un poco más de las diferentes operaciones que se pueden hacer en lenguaje ensamblador.
 
 ### Objetivo
+Conocer otra de las tantas operaciones disponibles en lenguaje ensamblador y conocer un poco del uso de la instrucción 'sub'.
 
 ### Introducción
+Se describe brevemente el funcionamiento del código para obtener el resultado de una resta entre dos números. Exponiendo línea a línea su explicación y mostrando los resultados obtenidos.
 
 ### Metodología
+<br>
+
+**Código**
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/111763968/221330398-b12fd52e-41f5-4b3f-8621-86dfb62ac0cd.png" width="700">
+</p>
+
+**sub**
+La instrucción 'sub' en ensamblador es una abreviatura de "subtract" (restar en español) y se utiliza para restar un valor de otro en una operación aritmética. Su uso es similar a la instrucción 'add' vista anteriormente en la práctica pasada.
+
+**Section .data**
+* Definimos la variable 'resultado' como una cadena de caracteres que contiene un texto, seguido de un carácter especial (10) para un salto de línea y carácter (13) para un retorno de carro.
+
+**Section .text**
+* Definimos el punto de entrada del programa con '_start'.
+* Movemos el valor 8 y 5 a los registros 'eax' y 'ebx', respectivamente.
+* Restamos el valor de 'ebx' a 'eax'.
+* Agregamos el valor 48 para obtener el resultado en su valor numérico en ASCII.
+* Almacenamos el valor resultante en la variable 'resultado'.
+* Configuramos los registros para llamar la función del sistema 'write'.
+    * EAX = 4: Código de llamada del sistema para la función 'write'.
+    * EBX = 1: Descriptor de archivo para la salida estándar.
+    * ECX La dirección de la palabra resultado.
+    * Finalmente realiza una interrupción para salir.
+* Ahora hacemos uso de la función del sistema 'exit' para finalizar la ejecución del programa.
 
 ### Resultados
 
+Obtenemos el resultado de restar el número 5 al número 8, obteniendo como resultado el valor de 3, como se puede ver a continuación: 
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/111763968/221331341-09461156-8d55-453d-a35c-9c66de66358f.png" width="1000">
+</p>
+
 ### Análisis
+El resultado inicial fue el esperado, logramos restar un número a otro, pero al intentar restar un número más grande a otro y obtener un resultado negativo es un poco más difícil de lo esperado, de esta forma podemos seguir viendo que realizar programas sencillos en otros lenguajes son fáciles de programar, pero aquí se siguen tornando difíciles, pero el resultado principal fue logrado y visto en los resultados.
 
 ### Conclusiones
+El lenguaje ensamblador puede ser mucho más difícil de entender porque representa un nivel de complejidad mucho más alto, realizar este tipo de prácticas nos pueden ayudar seguir comprendiendo este mundo que es totalmente distinto a lo que estamos acostumbrados. Pero sin lugar a duda, prácticas de este tipo siempre resultan ser desafiantes según el resultado que deseamos obtener.
 
 ### Referencias
+* Mendoza-Soto, J. L. (2020a, October 30). Instrucciones INC, DEC, ADD y SUB para lenguaje ensamblador en EMU 8086 [Video]. YouTube. https://www.youtube.com/watch?v=hyfbD_PhVc8&feature=youtu.be
 
 <br>
 
@@ -190,7 +261,7 @@ Al igual que en prácticas anteriores en este tema, se realizará un programa do
   <img src="https://user-images.githubusercontent.com/111763968/220955640-1d658348-fc52-4870-b03c-4b692df4c23c.png" width="700">
 </p>
 
-**Uso de la palabra 'mul'**
+**mul**
 
 La palabra mul en ensamblador es una instrucción que se utiliza para realizar la multiplicación de dos números enteros sin signo.
 La sintaxis de la instrucción varía según la arquitectura de la CPU, pero en general toma uno o más operandos y multiplica su contenido, almacenando el resultado en un registro específico.
@@ -234,13 +305,13 @@ Este tipo de prácticas parecen sencillas, pero al tratarse de lenguaje ensambla
 # Práctica No. 6 - División en Ensamblador
 
 ### Resumen
-La práctica consiste en dividir dos números y mostrar su resultado en consola. Similar a las prácticas vistas anteriormente.
+La práctica consiste en dividir dos números y mostrar su resultado en consola, teniendo ya un mejor conocimiento del uso de los registros de los que disponemos en ensamblador. Es una práctica similar a las prácticas vistas anteriormente en este tema.
 
 ### Objetivo
 Conocer el uso de la palabra div y aprender a realizar divisiones en ensamblador.
 
 ### Introducción
-Esta práctica trata de obtener el resultado de dividir dos números enteros y obtener un resultado para imprimir en consola. Haciendo uso de la palabra **div** para realizar dicha operación.
+Esta práctica trata de obtener el resultado de dividir dos números enteros y obtener un resultado para imprimir en consola. Haciendo uso de la palabra **div** para realizar dicha operación y tratando de aplicar ya nuestros conocimientos sobre lo aprendido en prácticas anteriores.
 
 ### Metodología
 <br>
@@ -250,10 +321,11 @@ Esta práctica trata de obtener el resultado de dividir dos números enteros y o
   <img src="https://user-images.githubusercontent.com/111763968/221072903-710d3621-bd2b-4f77-aed9-ff5ed6eba904.png" width="700">
 </p>
 
-**Uso de la palabra 'div'**
+**div**
 La palabra "div" es una instrucción de lenguaje ensamblador que se utiliza para realizar operaciones de división en una computadora. Además, cabe destacar que la operación "div" en lenguaje ensamblador tiene un uso limitado ya que los cocientes que se pueden almacenar son muy pequeños. Además, al realizar una división, es necesario verificar que el divisor no sea cero para evitar errores en la ejecución del programa
 
 **Explicación**
+
 * La sección **.bss** se utiliza para reservar espacio en memoria para la variable 'resultado'.
 * En la sección **.text** se declara el punto de entrada del programa con **_start** y se inicializan los registros BX, DX y AX como los valores 2, 0 y 8, respectivamente.
 * Se realiza la división de AX entre BX utilizando la instrucción **div**.
