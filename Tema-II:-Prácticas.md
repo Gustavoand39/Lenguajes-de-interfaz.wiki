@@ -54,7 +54,7 @@ El resultado de la práctica fue satisfactorio, pudiendo completar el mecanismo 
 La práctica se realizó con éxito, comparando los resultados al ejecutar el mecanismo dentro del videojuego se puede confirmar que la tabla de verdad del Medio Sumador y los vistos del mecanismo son correctas, podemos corroborar entonces que funciona a la perfección nuestro Medio Sumador. Por lo tanto y para concluir, el uso de las compuertas lógicas en esta práctica es correcto.
 
 ### Conclusiones
-Hacer es tipo de prácticas relacionadas con el mundo de los videojuegos siempre es algo grandioso desde mi punto de vista, ya que de esta manera podemos juntar el aprendizaje con algo que disfrutamos, como lo es el jugar videojuegos. Realizar esta práctica hizo reafirmar mis conocimientos en el funcionamiento de las compuertas lógicas y no fue una práctica para nada difícil de realizar, para mí fue divertida.
+Hacer este tipo de prácticas relacionadas con el mundo de los videojuegos siempre es algo grandioso desde mi punto de vista, ya que de esta manera podemos juntar el aprendizaje con algo que disfrutamos, como lo es el jugar videojuegos. Realizar esta práctica hizo reafirmar mis conocimientos en el funcionamiento de las compuertas lógicas y no fue una práctica para nada difícil de realizar, para mí fue divertida.
 
 ### Referencias
 * Enlace al video de YouTube donde se muestra el funcionamiento del Medio Sumador: [Medio sumador en Minecraft](https://youtu.be/Yz6LBeFIkPA)
