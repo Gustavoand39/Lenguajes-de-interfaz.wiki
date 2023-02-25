@@ -32,9 +32,9 @@ En este caso, se ha realizado cada una de las compuertas lógicas que conforman 
 * 3 compuertas AND.
 * 1 compuerta OR.
 
-Con ayuda de dos palancas estaremos ingresando los 1's y 0's dentro de la compuerta, estas activarán el mecanismo y mostrarán los resultados de 'sum' y 'carry'. Por ejemplo, si en la palanca B la activamos, la compuerta NOT invertirá la señal convirtiendo el 1 en un 0 y viceversa. La siguiente compuerta que es la AND, debe recibir ambas señales de entrada en 1 para que su salida también sea 1 y llegue a la compuerta OR. En cuanto a la compuerta OR, su salida será de 1 cuando al menos una de sus entradas sea 1.
+Con ayuda de dos palancas estaremos ingresando los bits de entrada dentro de la compuerta, estas activarán el mecanismo y mostrarán los resultados de 'sum' y 'carry'. Por ejemplo, si en la palanca B la activamos, la compuerta NOT invertirá la señal convirtiendo el 1 en un 0 y viceversa. La siguiente compuerta que es la AND, debe recibir ambas señales de entrada en 1 para que su salida también sea 1. En cuanto a la compuerta OR, su salida será de 1 cuando al menos una de sus entradas sea 1.
 
-Conociendo lo anterior, un medio sumador es un circuito lógico digital que realiza la suma binaria de dos bits (1's y 0's). Este circuito consta de dos entradas (A y B) y dos salidas (S y C). La salida S corresponde al resultado de la suma de los dos bits de entrada, mientras que la salida C representa el acarreo generado por la suma de los dos bits de entrada.
+Conociendo lo anterior, un medio sumador es un circuito lógico digital que realiza la suma binaria de dos bits. Este circuito consta de dos entradas (A y B) y dos salidas (S y C). La salida S corresponde al resultado de la suma de los dos bits de entrada, mientras que la salida C representa el acarreo generado por la suma de los dos bits de entrada.
 
 El funcionamiento del medio sumador es sencillo. Cuando ambos bits de entrada son 0, tanto S como C serán 0. Si ambos bits son 1, S será 0 y C será 1. Si uno de los bits es 0 y el otro es 1, S será 1 y C será 0.
 
@@ -51,7 +51,7 @@ El resultado de la práctica fue satisfactorio, pudiendo completar el mecanismo 
 </p>
 
 ### Análisis
-La práctica se realizó con éxito, comparando los resultados al ejecutar el mecanismo dentro del videojuego se puede confirmar que la tabla de verdad del Medio Sumador y los vistos del mecanismo, podemos corroborar que funciona a la perfección. Por lo tanto, el uso de las compuertas lógicas en esta prácticas son correctas.
+La práctica se realizó con éxito, comparando los resultados al ejecutar el mecanismo dentro del videojuego se puede confirmar que la tabla de verdad del Medio Sumador y los vistos del mecanismo son correctas, podemos corroborar entonces que funciona a la perfección nuestro Medio Sumador. Por lo tanto y para concluir, el uso de las compuertas lógicas en esta práctica es correcto.
 
 ### Conclusiones
 Hacer es tipo de prácticas relacionadas con el mundo de los videojuegos siempre es algo grandioso desde mi punto de vista, ya que de esta manera podemos juntar el aprendizaje con algo que disfrutamos, como lo es el jugar videojuegos. Realizar esta práctica hizo reafirmar mis conocimientos en el funcionamiento de las compuertas lógicas y no fue una práctica para nada difícil de realizar, para mí fue divertida.
