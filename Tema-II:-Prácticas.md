@@ -134,7 +134,7 @@ Esta práctica permite reafirmar los conocimientos obtenidos en la práctica del
 Se realiza la suma de dos números en lenguaje ensamblador haciendo uso de la instrucción '**add**' que nos ayudará a obtener el resultado de dicha suma. Conociendo cada vez más nuevas operaciones que podemos realizar en lenguaje ensamblador.
 
 ### Objetivo
-Obtener el resultado entre la suma de dos números enteros y mostrar el resultado en consola. Además, conocer el uso de la instrucción '**add**'.
+Obtener el resultado entre la suma de dos números enteros y mostrar el resultado en consola. Además, conocer el uso de la instrucción '**add**' y cuál es su funcionamiento usándolo en una sencilla práctica.
 
 ### Introducción
 En esta práctica estaremos comenzando con las operaciones básicas que se pueden hacer en lenguaje ensamblador, en este caso, se realizará la suma de dos números y obtendremos dicho resultado, el cual será impreso en la salida de consola del sistema. Una práctica sencilla, pero que tiene su grado de dificultad según el resultado que nos propongamos a obtener.
@@ -194,7 +194,7 @@ Es un programa muy sencillo de realizar y su vez complicado por la intención de
 Práctica donde se realizará la operación de una resta entre dos números enteros y su resultado será impreso en la consola del sistema. Conociendo un poco más de las diferentes operaciones que se pueden hacer en lenguaje ensamblador.
 
 ### Objetivo
-Conocer otra de las tantas operaciones disponibles en lenguaje ensamblador y conocer un poco del uso de la instrucción 'sub'.
+Conocer otra de las tantas operaciones disponibles en lenguaje ensamblador y conocer un poco del uso de la instrucción 'sub' con una práctica corta, poniendo en práctica su ejecución y uso.
 
 ### Introducción
 Se describe brevemente el funcionamiento del código para obtener el resultado de una resta entre dos números. Exponiendo línea a línea su explicación y mostrando los resultados obtenidos.
@@ -251,7 +251,7 @@ El lenguaje ensamblador puede ser mucho más difícil de entender porque represe
 En este trabajo se realiza la multiplicación entre dos números, obteniendo así su resultado en consola. Es un programa similar a las prácticas pasadas, solo que, en esta ocasión, cambiando la operación.
 
 ### Objetivo
-Comprender como obtener el resultado entre dos números que son multiplicados, así como, saber un poco el funcionamiento de la palabra '**mul**' y sus características.
+Comprender como obtener el resultado entre dos números que son multiplicados, así como, saber un poco el funcionamiento de la palabra '**mul**' y sus características, aplicando el conocimiento en una pequeña práctica donde se pondrán a prueba los conocimientos adquiridos durante su desarrollo.
 
 ### Introducción
 Al igual que en prácticas anteriores en este tema, se realizará un programa donde se multipliquen dos números, se obtenga el resultado de dicha multiplicación y se muestre en consola.
@@ -310,7 +310,7 @@ Este tipo de prácticas parecen sencillas, pero al tratarse de lenguaje ensambla
 La práctica consiste en dividir dos números y mostrar su resultado en consola, teniendo ya un mejor conocimiento del uso de los registros de los que disponemos en ensamblador. Es una práctica similar a las prácticas vistas anteriormente en este tema por lo que no será nada nuevo de afrontar.
 
 ### Objetivo
-Conocer el uso de la palabra div y aprender a realizar divisiones en ensamblador.
+Conocer el uso de la palabra div y aprender a realizar divisiones en ensamblador. Con esta práctica terminaremos las operaciones básicas que podremos hacer dentro del lenguaje ensamblador y cada vez nos acercaremos más al entendimiento básico del lenguaje.
 
 ### Introducción
 Esta práctica trata de obtener el resultado de dividir dos números enteros y obtener un resultado para imprimir en consola. Haciendo uso de la palabra **div** para realizar dicha operación y tratando de aplicar ya nuestros conocimientos sobre lo aprendido en prácticas anteriores.
