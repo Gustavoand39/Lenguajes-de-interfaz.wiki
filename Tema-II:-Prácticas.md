@@ -134,7 +134,7 @@ Esta práctica permite reafirmar los conocimientos obtenidos en la práctica del
 Se realiza la suma de dos números en lenguaje ensamblador haciendo uso de la instrucción '**add**' que nos ayudará a obtener el resultado de dicha suma. Conociendo cada vez más nuevas operaciones que podemos realizar en lenguaje ensamblador.
 
 ### Objetivo
-Obtener el resultado entre la suma de dos números con números enteros y mostrar el resultado en consola. Además, conocer el uso de la instrucción '**add**'.
+Obtener el resultado entre la suma de dos números enteros y mostrar el resultado en consola. Además, conocer el uso de la instrucción '**add**'.
 
 ### Introducción
 En esta práctica estaremos comenzando con las operaciones básicas que se pueden hacer en lenguaje ensamblador, en este caso, se realizará la suma de dos números y obtendremos dicho resultado, el cual será impreso en la salida de consola del sistema. Una práctica sencilla, pero que tiene su grado de dificultad según el resultado que nos propongamos a obtener.
@@ -169,7 +169,7 @@ Es utilizada para realizar la suma entre dos operandos y almacenar el resultado 
 
 ### Resultados
 
-Los resultados son los esperados, logrando la impresión en consola del resultado producto de sumar dos números enteros. La instrucción de 'add' es muy sencilla de comprender y no es una práctica que requiera de demasiada habilidad y comprensión. Por lo tanto, la conclusión de esta práctica fue exitosa.
+Los resultados son los esperados, logrando la impresión en consola del resultado, producto de sumar dos números enteros. La instrucción de 'add' es muy sencilla de comprender y no es una práctica que requiera de demasiada habilidad y comprensión. Por lo tanto, la conclusión de esta práctica fue exitosa.
 <p align="center">
   <img src="https://user-images.githubusercontent.com/111763968/221327959-4ff9147a-de07-405b-a329-57267e44b926.png" width="1000">
 </p>
@@ -177,10 +177,10 @@ Los resultados son los esperados, logrando la impresión en consola del resultad
 📝 **Nota:** En la imagen se muestra un '%' que se imprimía cada que ejecutaba el programa, sin importar lo que hiciera siempre se mostraba, pero no influía al resultado final de la práctica.
 
 ### Análisis
-La práctica concluyó de buena manera y se presentaron los resultados esperados en primera instancia. Al querer realizar que la el resultado de la suma soportará dos dígitos en lugar de uno fue algo más complicado de realizar, pero como introducción a las operaciones matemáticas fue una buena práctica para entender su funcionamiento en este lenguaje.
+La práctica concluyó de buena manera y se presentaron los resultados esperados en primera instancia. Al querer realizar que el resultado de la suma soportara dos dígitos en lugar de uno fue algo más complicado de realizar, pero como introducción a las operaciones matemáticas fue una buena práctica para entender su funcionamiento en este lenguaje.
 
 ### Conclusiones
-Es un programa muy sencillo de realizar y su vez complicado por la intención de querer soportar más dígitos en los resultados, ya que su complejidad radica en tener que convertir el resultado a su representación en ASCII, esto será en mi opinión, la parte más difícil de código. Pero a su vez, te hace reflexionar en su solución, cosa que en otros lenguajes no sucede, siendo mucho más fácil de resolver este de problemáticas.
+Es un programa muy sencillo de realizar y su vez complicado por la intención de querer soportar más dígitos en los resultados, ya que su complejidad radica en tener que convertir el resultado a su representación en ASCII, esto será en mi opinión, la parte más difícil del código. Pero a su vez, te hace reflexionar en su solución, cosa que en otros lenguajes no sucede, siendo mucho más fácil de resolver este tipo de problemáticas.
 
 ### Referencias
 * Programación en lenguaje ensamblador/Primeros conceptos - Wikilibros. (n.d.). https://es.wikibooks.org/wiki/Programaci%C3%B3n_en_lenguaje_ensamblador/Primeros_conceptos
@@ -224,7 +224,7 @@ La instrucción 'sub' en ensamblador es una abreviatura de "subtract" (restar en
     * EAX = 4: Código de llamada del sistema para la función 'write'.
     * EBX = 1: Descriptor de archivo para la salida estándar.
     * ECX La dirección de la palabra resultado.
-    * Finalmente realiza una interrupción para salir.
+    * Finalmente se realiza una interrupción para salir.
 * Ahora hacemos uso de la función del sistema 'exit' para finalizar la ejecución del programa.
 
 ### Resultados
@@ -235,7 +235,7 @@ Obtenemos el resultado de restar el número 5 al número 8, obteniendo como resu
 </p>
 
 ### Análisis
-El resultado inicial fue el esperado, logramos restar un número a otro, pero al intentar restar un número más grande a otro y obtener un resultado negativo es un poco más difícil de lo esperado, de esta forma podemos seguir viendo que realizar programas sencillos en otros lenguajes son fáciles de programar, pero aquí se siguen tornando difíciles, pero el resultado principal fue logrado y visto en los resultados.
+El resultado inicial fue el esperado, logramos restar un número a otro, pero al intentar restar un número más grande a otro y obtener un resultado negativo es un poco más difícil de lo esperado, de esta forma podemos seguir viendo que realizar programas sencillos en otros lenguajes, ahí son fáciles de programar, pero aquí se siguen tornando difíciles, pero el resultado principal fue logrado y visto en los resultados mostrados.
 
 ### Conclusiones
 El lenguaje ensamblador puede ser mucho más difícil de entender porque representa un nivel de complejidad mucho más alto, realizar este tipo de prácticas nos pueden ayudar seguir comprendiendo este mundo que es totalmente distinto a lo que estamos acostumbrados. Pero sin lugar a duda, prácticas de este tipo siempre resultan ser desafiantes según el resultado que deseamos obtener.
@@ -275,7 +275,7 @@ El código realiza una serie de operaciones matemáticas y luego imprime el resu
 * La primera línea define la sección de datos llamada '**.bss**' y se declara una variable llamada 'resultado' que se trata de un byte reservado (resb) para contener un solo valor.
 * La siguiente línea define una sección de código llamada '**.text**' y declara que la función "**_start**" sea global, esto indica que es la función de inicio del programa.
 * Dentro de las siguientes líneas de código se realiza la multiplicación de dos números. Primero, se mueve el número 3 al registro AX y luego se mueve el número 3 al registro CS. En seguida, se multiplica el contenido de AX y CX, lo que produce el resultado de 9, este será almacenado en los registros DX y AX.
-* Se agrega el número 48 al contenido de 48, al agregar este número al resultado hará que el resultado de la multiplicación sea convertido a su representación en ASCII.
+* Se agrega el número 48 al contenido del resultado, al agregar este número hará que el resultado de la multiplicación sea convertido a su representación en ASCII.
 * Ahora se mueve el contenido de AX a la variable "resultado" definida en un inicio.
 * Ahora llamaremos la función del sistema de escritura 'write' con las siguientes líneas:
     * **EAX = 4:** Código de llamada del sistema para la función 'write'.
@@ -286,7 +286,7 @@ El código realiza una serie de operaciones matemáticas y luego imprime el resu
 
 ### Resultados
 
-Se obtiene el resultado de imprimir dos números 3 entre sí, dicho resultado es de 9 y es el mostrado en la captura siguiente:
+Se obtiene el resultado de multiplicar dos números 3 entre sí, dicho resultado es de 9 y es el mostrado en la imagen siguiente:
 <p align="center">
   <img src="https://user-images.githubusercontent.com/111763968/221066659-36b53e5e-29b7-4781-ac7e-84a390f5e940.png" width="1000">
 </p>
@@ -297,7 +297,7 @@ Se obtiene el resultado de imprimir dos números 3 entre sí, dicho resultado es
 Realizar esta práctica fue sencilla ya que no requería de demasiada lógica de programación y los resultados fueron los esperados sin ningún contratiempo.
 
 ### Conclusiones
-Este tipo de prácticas parecen sencillas, pero al tratarse de lenguaje ensamblador nos podemos dar cuenta que hasta la línea más simple de programar en otros lenguajes se puede tornar complicada. Pero siempre se pueden superar los contratiempos que surjan.
+Este tipo de prácticas parecen sencillas, pero al tratarse de lenguaje ensamblador nos podemos dar cuenta que hasta la línea más simple de programar en otros lenguajes se puede tornar complicada. Pero siempre se pueden superar los contratiempos que surjan y podemos dar por concluida esta práctica.
 
 ### Referencias
 * Operadores Aritméticos. (n.d.). http://sistel.xp3.biz/microprocesadores/clases_ejemplos/masm/masm_op_aritmeticos.html
@@ -307,7 +307,7 @@ Este tipo de prácticas parecen sencillas, pero al tratarse de lenguaje ensambla
 # Práctica No. 6 - División en Ensamblador
 
 ### Resumen
-La práctica consiste en dividir dos números y mostrar su resultado en consola, teniendo ya un mejor conocimiento del uso de los registros de los que disponemos en ensamblador. Es una práctica similar a las prácticas vistas anteriormente en este tema.
+La práctica consiste en dividir dos números y mostrar su resultado en consola, teniendo ya un mejor conocimiento del uso de los registros de los que disponemos en ensamblador. Es una práctica similar a las prácticas vistas anteriormente en este tema por lo que no será nada nuevo de afrontar.
 
 ### Objetivo
 Conocer el uso de la palabra div y aprender a realizar divisiones en ensamblador.
@@ -338,7 +338,7 @@ La palabra "div" es una instrucción de lenguaje ensamblador que se utiliza para
 
 ### Resultados
 
-Se obtiene la impresión de el resultado de la división entre los números 8 y 2, dando como resultado un 4 impreso en consola.
+Se obtiene la impresión del resultado de la división entre los números 8 y 2, dando como resultado un 4 que fue impreso en la consola.
 <p align="center">
   <img src="https://user-images.githubusercontent.com/111763968/221076835-55458a70-9087-45c3-ae62-cccc6db01395.png" width="1000">
 </p>
