@@ -204,7 +204,7 @@ Se describe brevemente el funcionamiento del código para obtener el resultado d
 
 **Código**
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/111763968/221330398-b12fd52e-41f5-4b3f-8621-86dfb62ac0cd.png" width="700">
+  <img src="https://user-images.githubusercontent.com/111763968/221339462-deb14c1d-9581-42c1-a3f7-6a0c162ecf6d.png" width="700">
 </p>
 
 **sub**
