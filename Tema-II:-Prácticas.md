@@ -148,6 +148,7 @@ En esta práctica estaremos comenzando con las operaciones básicas que se puede
 </p>
 
 **add**
+
 Es utilizada para realizar la suma entre dos operandos y almacenar el resultado en el primer operando.
 
 **Section .data**
@@ -207,6 +208,7 @@ Se describe brevemente el funcionamiento del código para obtener el resultado d
 </p>
 
 **sub**
+
 La instrucción 'sub' en ensamblador es una abreviatura de "subtract" (restar en español) y se utiliza para restar un valor de otro en una operación aritmética. Su uso es similar a la instrucción 'add' vista anteriormente en la práctica pasada.
 
 **Section .data**
