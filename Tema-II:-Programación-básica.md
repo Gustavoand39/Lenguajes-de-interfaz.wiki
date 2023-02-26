@@ -11,7 +11,6 @@ NASM utiliza la sintaxis de Intel para el lenguaje ensamblador x86. Además, evi
 </p>
 
 # 2.2 Ciclos numéricos
-
 Como en cualquier otro lenguaje de programación, hay ocasiones en las que es necesario hacer que el programa no siga una secuencia lineal, sino que repita varias veces una misma instrucción o bloque de instrucciones antes de continuar con el resto del programa, es para esto que se utilizan los **ciclos**.
 Existen varios tipos de ciclos predefinidos en ensamblador, aunque también se pueden crear ciclos personalizados por medio de instrucciones de salto.
 
@@ -109,3 +108,126 @@ Los saltos condicionales son los siguientes:
 * **Jump if Grater or Equal (JGE):** Salta cuando el valor es mayor o igual.
 * **Jump if Less (JL):** Salta cuando el valor es menor.
 * **Jump if Less or Equal (JLE):** Salta cuando el valor es menor o igual
+
+# 2.6 Ciclos condicionales
+Dentro de la programación existen ocasiones en la que es necesario ejecutar una misma instrucción un cierto número de veces, el cual no siempre es conocido por el programador o puede cambiar durante la ejecución del programa, para lo que existen los ciclos condicionales, los cuales una vez se cumpla la condición que tienen establecida, dejaran de ejecutarse como ciclo y permitirán que el programa continúe con su flujo normal.
+
+En ensamblador no existen de forma predefinida estos ciclos, pero pueden crearse haciendo uso de los saltos incondicionales, generando ciclos que se repetirán hasta que se cumpla la condición definida por el programador.
+
+**Por ejemplo:**
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/111763968/221428933-e70c650d-d6ee-4635-91f4-55c90988bc89.png" width="800">
+</p>
+
+# 2.7 Incremento y decremento
+En ensamblador existen dos instrucciones que cumplen con el propósito de aumentar o reducir el valor contenido dentro de un registro.
+
+### INC
+Incrementa en uno el valor contenido dentro del registro que se le dé como parámetro.
+
+### DEC
+Reduce en uno el valor contenido dentro del registro que se le dé como parámetro.
+
+**Por ejemplo:**
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/111763968/221429176-1f9fdfda-b0ee-498e-bd2c-ede39dbe4a27.png" width="800">
+</p>
+
+En este código:
+* Primero se carga el valor 5 en el registro AX.
+* Luego, se utiliza la instrucción DEC para restar 1 al valor de AX.
+* Y luego INC para sumar 1 al valor de AX.
+
+También se muestra cómo usar DEC e INC para decrementar y aumentar el valor de una memoria apuntada por el registro BX.
+* Primero, se carga el valor 10 en BX. 
+* Luego se utiliza DEC para restar 1 al valor de memoria apuntado por BX.
+* Después, se utiliza INC para sumar 1 al valor de memoria apuntado por BX.
+
+Nótese que, en ambos casos, se utiliza WORD PTR para indicar que se está trabajando con un dato de 16 bits.
+
+# 2.8 Captura de cadenas con formato
+El capturar cadenas con formato permite el movimiento, comparación o búsqueda rápida entre bloques de datos, las instrucciones son las siguientes:
+
+### MOVC
+Esta instrucción permite transferir un carácter de una cadena.
+
+### MOVW
+Esta instrucción permite transferir una palabra de una cadena.
+
+### CMPC
+Este comando es utilizado para comparar un carácter de una cadena.
+
+### CMPW
+Esta instrucción es utilizada para comparar una palabra de una cadena.
+
+### SCAC
+Esta instrucción permite buscar un carácter de una cadena.
+
+### SCAW
+Esta instrucción se utiliza para buscar una palabra de una cadena.
+
+### LODC
+Esta instrucción permite cargar un carácter de una cadena.
+
+### LODW
+Esta instrucción es utilizada para cargar una palabra de una cadena.
+
+### STOC
+Esta instrucción permite guardar un carácter de una cadena.
+
+### STOW
+Esta instrucción es utilizada para guardar una palabra de una cadena.
+
+# 2.9 Instrucciones aritméticas
+Dentro de ensamblador se pueden llevar a cabo las 4 instrucciones aritméticas básicas, cada una de ellas cuenta con su propia función:
+
+### Instrucción de Suma ADD
+Suma los operandos que se le dan y guarda el resultado en el primer operando.
+
+**Ejemplo:**
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/111763968/221429802-f0305aee-39b6-43f5-9c7f-eb1d834b09be.png" width="700">
+</p>
+
+### Instrucción de Resta SUB
+Resta el primer operando al segundo y almacena el resultado en el primero.
+
+**Ejemplo:**
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/111763968/221429842-8f134132-aa47-4966-99d6-5cd6774c933c.png" width="700">
+</p>
+
+### Instrucción de multiplicación MUL
+Multiplica el contenido del acumulador por el operando, a diferencia de los métodos anteriores, solo es necesario indicar el valor por el que se multiplicará, ya que el resultado siempre es almacenado en el registro AX.
+
+**Ejemplo:**
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/111763968/221429911-4f5120e2-a8f6-4a57-9e24-2477c2e0e1f1.png" width="700">
+</p>
+
+### Instrucción de división DIV:
+Divide un numero contenido en el acumulador entre el operando fuente, el cociente se guarda en AL o AX y el resto en AH o DX según el operando sea byte o palabra respectivamente. Es necesario que DX o AH sean cero antes de la operación por lo que es necesario utilizar el ajuste de división antes del la instrucción DIV.
+
+**Ejemplo:**
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/111763968/221429955-6da8ec14-ad27-4350-9a92-56f03fecaae1.png" width="700">
+</p>
+
+# 2.10 Manipulación de la pila
+La pila es un grupo de localidades de memoria que se reservan para contar con un espacio de almacenamiento temporal cuando el programa se está ejecutando.
+
+La pila es una estructura de datos del tipo LIFO (Last In First Out), esto quiere decir que el último dato que es introducido en ella, es el primero que saldrá al sacar datos de la pila.
+
+Para la manipulación de la pila ensamblador cuenta con dos instrucciones específicas, las cuales son las siguientes:
+
+### Push
+Esta instrucción permite almacenar el contenido del operando dentro de la última posición de la pila.
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/111763968/221430660-6304d88d-1061-47f0-bead-7a6357764e49.png" width="700">
+</p>
+
+### Pop
+Esta instrucción toma el último dato almacenado en la pila y lo carga al operando.
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/111763968/221430627-5564dbe8-a5a6-43bb-a0db-3454b68cd6cc.png" width="700">
+</p>
