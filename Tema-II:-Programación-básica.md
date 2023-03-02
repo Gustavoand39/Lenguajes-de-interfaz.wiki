@@ -231,3 +231,10 @@ Esta instrucción toma el último dato almacenado en la pila y lo carga al opera
 <p align="center">
   <img src="https://user-images.githubusercontent.com/111763968/221430627-5564dbe8-a5a6-43bb-a0db-3454b68cd6cc.png" width="700">
 </p>
+
+# 2.11 Obtención de cadena con representación decimal
+# 2.12 Instrucciones lógicas
+# 2.13 Desplazamiento y rotación
+# 2.14 Obtención de una cadena con la representación hexadecimal
+# 2.15 Captura y almacenamiento de datos numéricos
+# 2.16 Operaciones básicas sobre archivos de disco
