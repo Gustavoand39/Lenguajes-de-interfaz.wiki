@@ -354,3 +354,75 @@ Es una operación sencilla y sin complicaciones si solamente se requiere de real
 ### Referencias
 * División en lenguaje ensamblador. (2013, July 22). Cursos Gratis. https://conocimientosweb.net/dcmt/ficha19682.html
 * ¿Como dividir en lenguaje ensamblador? (2018b, December 27). Stack Overflow En Español. https://es.stackoverflow.com/questions/225866/como-dividir-en-lenguaje-ensamblador
+
+# Práctica No. 7 - Desplazamiento a la izquierda
+
+### Resumen
+
+### Objetivo
+
+### Introducción
+
+### Metodología
+
+### Resultados
+
+### Análisis
+
+### Conclusiones
+
+### Referencias
+
+# Práctica No. 8 - Desplazamiento a la derecha
+
+### Resumen
+
+### Objetivo
+
+### Introducción
+
+### Metodología
+
+### Resultados
+
+### Análisis
+
+### Conclusiones
+
+### Referencias
+
+# Práctica No. 9 - Rotación a la izquierda
+
+### Resumen
+
+### Objetivo
+
+### Introducción
+
+### Metodología
+
+### Resultados
+
+### Análisis
+
+### Conclusiones
+
+### Referencias
+
+# Práctica No. 10 - Rotación a la derecha
+
+### Resumen
+
+### Objetivo
+
+### Introducción
+
+### Metodología
+
+### Resultados
+
+### Análisis
+
+### Conclusiones
+
+### Referencias
