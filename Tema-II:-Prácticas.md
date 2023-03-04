@@ -358,7 +358,7 @@ Es una operación sencilla y sin complicaciones si solamente se requiere de real
 # Práctica No. 7 - Desplazamiento a la izquierda
 
 ### Resumen
-La práctica consistirá en desplazar a la izquierda a un bit en determinadas veces según lo indique el operando fuente. Mostrando en consola los resultados que pueda arrojar dicho desplazamiento y comprendiendo su funcionamiento.
+La práctica consistirá en desplazar a la izquierda a un bit en una cantidad determinadas de veces según lo indique el operando fuente. Mostrando en consola los resultados que pueda arrojar dicho desplazamiento y comprendiendo su funcionamiento.
 
 ### Objetivo
 Comprender el funcionamiento de la instrucción de desplazamiento, ya sea a la derecha o izquierda. Aplicando conocimientos adquiridos hasta el momento para un mejor entendimiento de varios conocimientos previos y actuales.
