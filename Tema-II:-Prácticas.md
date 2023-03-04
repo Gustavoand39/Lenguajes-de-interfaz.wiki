@@ -353,76 +353,180 @@ Es una operación sencilla y sin complicaciones si solamente se requiere de real
 
 ### Referencias
 * División en lenguaje ensamblador. (2013, July 22). Cursos Gratis. https://conocimientosweb.net/dcmt/ficha19682.html
-* ¿Como dividir en lenguaje ensamblador? (2018b, December 27). Stack Overflow En Español. https://es.stackoverflow.com/questions/225866/como-dividir-en-lenguaje-ensamblador
+* ¿Como dividir en lenguaje ensamblador? (2018, December 27). Stack Overflow En Español. https://es.stackoverflow.com/questions/225866/como-dividir-en-lenguaje-ensamblador
 
 # Práctica No. 7 - Desplazamiento a la izquierda
 
 ### Resumen
+La práctica consistirá en desplazar a la izquierda a un bit en determinadas veces según lo indique el operando fuente. Mostrando en consola los resultados que pueda arrojar dicho desplazamiento y comprendiendo su funcionamiento.
 
 ### Objetivo
+Comprender el funcionamiento de la instrucción de desplazamiento, ya sea a la derecha o izquierda. Aplicando conocimientos adquiridos hasta el momento para un mejor entendimiento de varios conocimientos previos y actuales.
 
 ### Introducción
+Se ejecutarán instrucciones vistas en prácticas pasadas, donde en esta ocasión se tratará de mover un bit n cantidad de veces hacia un lateral, donde se reflejará un resultado diferente al inicial para mostrar los cambios que puede provocar en el mismo.
 
 ### Metodología
+<br>
+
+**Código**
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/111763968/222860294-890e21b2-eea1-42b2-9dc0-b84773cc5360.png" width="600">
+</p>
+
+* En esta ocasión, se siguen implementando instrucciones básicas vistas en prácticas pasadas, por lo que, no se explicaran en detalle. (Para ello ver prácticas pasadas para entender dichas instrucciones).
+* Movemos un 2 al registro ebx.
+* Realizamos un desplazamiento a la izquierda de un byte con la instrucción SHL. Esto multiplica el valor de ebx por 2^2 (4), por lo que ahora ebx contiene el valor de 8.
+* Agregamos un 48 para convertir el resultado de ebx a su equivalente en ASCII.
+* Hacemos las instrucciones típicas para imprimir el resultado en consola.
+* Finalmente salimos del programa.
 
 ### Resultados
 
+Se obtiene la impresión que habíamos previsto, en consola se muestra un 8, resultado del desplazamiento del registro ebx que contenía un 2 hacia la izquierda en un byte.
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/111763968/222861022-3660cedf-03c3-402d-9bdb-71003166b3b3.png" width="1000">
+</p>
+
 ### Análisis
+El resultado fue el esperado sin demasiadas complicaciones, es una instrucción bastante sencilla de comprender y de aplicar, por lo que, el objetivo de esta práctica fue exitoso y ahora conocemos un poco más del desplazamiento de bytes hacia la izquierda.
 
 ### Conclusiones
+Con este tipo de prácticas se comprueba que los conocimientos básicos ya se han dominado en su totalidad, por lo que no es muy difícil entender nuevas instrucciones, y esta instrucción no fue para nada difícil, fue sencilla de comprender y de aplicar los conocimientos sin demasiadas complejidades.
 
 ### Referencias
+* 2.14 Desplazamiento y rotación. (2018, November 12). Lenguajes De Interfaz. https://ittlenguajesdeinterfaz.wordpress.com/2-14-desplazamiento-y-rotacion/
 
 # Práctica No. 8 - Desplazamiento a la derecha
 
 ### Resumen
+La práctica consistirá en desplazar a la derecha un bit n cantidad de veces según lo indique el operando fuente. Mostrando en consola los resultados que pueda arrojar dicho desplazamiento y comprendiendo su funcionamiento.
 
 ### Objetivo
+Comprender el funcionamiento de la instrucción de desplazamiento, ya sea a la derecha o izquierda. Aplicando conocimientos adquiridos hasta el momento para un mejor entendimiento de varios conocimientos previos y actuales.
 
 ### Introducción
+Se ejecutarán instrucciones vistas en prácticas pasadas, donde en esta ocasión se tratará de mover un bit n cantidad de veces hacia un lateral, donde se reflejará un resultado diferente al inicial para mostrar los cambios que puede provocar en el mismo.
 
 ### Metodología
+<br>
+
+**Código**
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/111763968/222863452-03a17a11-5822-4767-b74c-163f2bcefd8e.png" width="600">
+</p>
+
+* En esta ocasión, se siguen implementando instrucciones básicas vistas en prácticas pasadas, pero a diferencia de ellas, esta vez ocuparemos de un par de líneas más para poder imprimir el salto de línea y el retorno de carro, cosa que en prácticas pasadas lo hacíamos de diferente manera.
+* Se declara la variable ln en la sección .data que contiene el salto de línea (10) y el retorno de carro (13).
+* Se declara una variable que funciona como constante que especifica la longitud de los caracteres de salto de línea y retorno de carro.
+* Movemos un 8 al registro ebx.
+* Realizamos un desplazamiento a la derecha de un byte con la instrucción SHL. Esto divide el valor de ebx por 2, por lo que ahora ebx contiene el valor de 4.
+* Agregamos un 48 para convertir el resultado de ebx a su equivalente en ASCII.
+* Hacemos las instrucciones típicas para imprimir el resultado en consola. Además de imprimir el salto de línea y el retorno de carro que declaramos en un comienzo. La variable "ln" se imprimirá en la pantalla utilizando la longitud especificada por "lonln".
+* Finalmente salimos del programa.
 
 ### Resultados
 
+Se obtiene la impresión que habíamos previsto desde un comienzo, en consola se muestra un 4, resultado del desplazamiento del registro ebx que contenía el valor de 8 hacia la izquierda en un byte.
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/111763968/222864002-a80c0aa3-0a13-4961-9394-62687b5cb194.png" width="1000">
+</p>
+
 ### Análisis
+Al igual que en la práctica anterior, el resultado fue el esperado y sin demasiadas complicaciones, pudiendo completar la práctica en poco tiempo.
 
 ### Conclusiones
+Al completar la práctica anterior, esta desde luego no fue para nada complicada ya que en esencia es la misma práctica, solo que esta vez recorriendo hacia la izquierda el byte, en lugar de hacia la izquierda. Aplicando correctamente ambos desplazamientos sin demasiada complejidad y completando el objetivo de dicha práctica.
 
 ### Referencias
+* 2.14 Desplazamiento y rotación. (2018, November 12). Lenguajes De Interfaz. https://ittlenguajesdeinterfaz.wordpress.com/2-14-desplazamiento-y-rotacion/
 
 # Práctica No. 9 - Rotación a la izquierda
 
 ### Resumen
+En esta práctica se muestra el funcionamiento de la instrucción de rotación, dicha instrucción puede ser aplicada tanto a la izquierda como a la derecha al igual que la instrucción de desplazamiento. Mostrando los efectos que aplica al usarlo con algunos registros que contienen algún número.
 
 ### Objetivo
+Comprender el funcionamiento de la instrucción de rotación. Aplicando conocimientos pasados para reforzar y comprender dichos conocimientos y, adquiriendo otros nuevos.
 
 ### Introducción
+Se ejecutarán varias instrucciones vistas en prácticas pasadas, donde en esta ocasión se tratará de rotar un byte hacia la izquierda que tiene un valor inicial utilizando la instrucción "rol", dicho resultado final será impreso a través de consola para conocer el efecto que tuvo dicha rotación.
 
 ### Metodología
+<br>
+
+**Código**
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/111763968/222868399-ae88b7cc-c9eb-4310-b9e6-2ddfde023716.png" width="600">
+</p>
+
+* En la sección ".data" se definen tres cadenas de caracteres: "Titulo de la práctica", "El mensaje del resultado" y el salto de línea con su retorno de carro.
+* En la siguiente sección se reserva un byte para almacenar el resultado de la rotación.
+* Se realiza la rotación a la izquierda de un byte que contiene el valor inicial de 128 utilizando la instrucción de "rol bl, 1".
+* Se suma un 48 al resultado obtenido para obtener su equivalente en ASCII.
+* Se muestran los tres mensajes definidos al comienzo:
+    * El título de la práctica.
+    * El mensaje de "El resultado es".
+    * El salto de línea con el retorno de carro.
+* Finalmente se realiza una llamada al sistema para salir del programa.
 
 ### Resultados
 
+Se muestran los resultados obtenidos de imprimir las diferentes cadenas de caracteres y el resultado de rotar un byte hacia la izquierda.
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/111763968/222869327-108020df-0f14-452d-b376-77808599c8eb.png" width="1000">
+</p>
+
 ### Análisis
+El resultado es el esperado, obteniéndolo sin muchas complicaciones. Además, se cumple el reto propuesto de unir la práctica del "Hola Mundo" con esta, obteniendo en el resultado final una cadena de caracteres que especifica el nombre de la práctica y otra donde define el resultado.
 
 ### Conclusiones
+Es una práctica algo difícil de entender en un inicio, pero tampoco es demasiado compleja de comprender al final. Se cumple el objetivo inicial de la práctica y se logra resolver el reto planteando, de esta manera podemos concluir que la práctica inicial del "Hola Mundo" sirvió mucho y no fue difícil integrarlo en esta práctica.
 
 ### Referencias
+* 2.14 Desplazamiento y rotación. (2018, November 12). Lenguajes De Interfaz. https://ittlenguajesdeinterfaz.wordpress.com/2-14-desplazamiento-y-rotacion/
 
 # Práctica No. 10 - Rotación a la derecha
 
 ### Resumen
+En esta práctica se muestra el funcionamiento de la instrucción de rotación, dicha instrucción puede ser aplicada tanto a la izquierda como a la derecha al igual que la instrucción de desplazamiento. Mostrando los efectos que aplica al usarlo con algunos registros que contienen algún número.
 
 ### Objetivo
+Comprender el funcionamiento de la instrucción de rotación. Aplicando conocimientos pasados para reforzar y comprender dichos conocimientos y, adquiriendo otros nuevos.
 
 ### Introducción
+Se ejecutarán varias instrucciones vistas en prácticas pasadas, donde en esta ocasión se tratará de rotar un byte hacia la izquierda que tiene un valor inicial utilizando la instrucción "rol", dicho resultado final será impreso a través de consola para conocer el efecto que tuvo dicha rotación.
 
 ### Metodología
+<br>
+
+**Código**
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/111763968/222869400-eaa001c9-b163-4de6-a91e-2fec33dc02b3.png" width="600">
+</p>
+
+* En la sección ".data" se definen tres cadenas de caracteres: "Titulo de la práctica", "El mensaje del resultado" y el salto de línea con su retorno de carro.
+* En la siguiente sección se reserva un byte para almacenar el resultado de la rotación.
+* Se realiza la rotación a la derecha de un byte que contiene el valor inicial de 128 utilizando la instrucción de "rol bl, 1".
+* Se suma un 48 al resultado obtenido para obtener su equivalente en ASCII.
+* Se muestran los tres mensajes definidos al comienzo:
+    * El título de la práctica.
+    * El mensaje de "El resultado es".
+    * El salto de línea con el retorno de carro.
+* Finalmente se realiza una llamada al sistema para salir del programa.
 
 ### Resultados
 
+Al igual que en la práctica anterior, se obtiene el resultado esperado y se observa el resultado final de realizar la rotación a la derecha en la consola.
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/111763968/222869444-61ddceef-eff4-4316-a77f-769cb40947a6.png" width="1000">
+</p>
+
 ### Análisis
+El resultado es el esperado, obteniéndolo sin muchas complicaciones. Además, se cumple el reto propuesto que al igual que en la práctica anterior es de unir la práctica del "Hola Mundo" con esta, obteniendo en el resultado final una cadena de caracteres que especifica el nombre de la práctica y otra donde define el resultado. Esto para indicar algo más de información útil y que no solo imprimamos el resultado sin más.
 
 ### Conclusiones
+Con ayuda de esta práctica y de la anterior, queda mucho más claro cómo funciona la instrucción de rotación y los efectos que tendrá al usar dicha instrucción, así como cada día más nos adaptados al lenguaje ensamblador, realizando prácticas sencillas a la par que complejas para resolver pequeñas problemáticas que se nos plantean.
 
 ### Referencias
+* 2.14 Desplazamiento y rotación. (2018, November 12). Lenguajes De Interfaz. https://ittlenguajesdeinterfaz.wordpress.com/2-14-desplazamiento-y-rotacion/
