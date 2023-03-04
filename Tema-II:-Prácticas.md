@@ -436,7 +436,7 @@ Se obtiene la impresión que habíamos previsto desde un comienzo, en consola se
 Al igual que en la práctica anterior, el resultado fue el esperado y sin demasiadas complicaciones, pudiendo completar la práctica en poco tiempo.
 
 ### Conclusiones
-Al completar la práctica anterior, esta desde luego no fue para nada complicada ya que en esencia es la misma práctica, solo que esta vez recorriendo hacia la izquierda el byte, en lugar de hacia la izquierda. Aplicando correctamente ambos desplazamientos sin demasiada complejidad y completando el objetivo de dicha práctica.
+Al completar la práctica anterior, esta desde luego no fue para nada complicada ya que en esencia es la misma práctica, solo que esta vez recorriendo hacia la derecha el byte, en lugar de hacia la izquierda. Aplicando correctamente ambos desplazamientos sin demasiada complejidad y completando el objetivo de dicha práctica.
 
 ### Referencias
 * 2.14 Desplazamiento y rotación. (2018, November 12). Lenguajes De Interfaz. https://ittlenguajesdeinterfaz.wordpress.com/2-14-desplazamiento-y-rotacion/
