@@ -13,7 +13,7 @@
 * [💻 Práctica No. 7 - Desplazamiento a la izquierda](https://github.com/Gustavoand39/Lenguajes-de-interfaz/wiki/Tema-II:-Pr%C3%A1cticas#pr%C3%A1ctica-no-7---desplazamiento-a-la-izquierda)
 * [💻 Práctica No. 8 - Desplazamiento a la derecha](https://github.com/Gustavoand39/Lenguajes-de-interfaz/wiki/Tema-II:-Pr%C3%A1cticas#pr%C3%A1ctica-no-8---desplazamiento-a-la-derecha)
 * [💻 Práctica No. 9 - Rotación a la izquierda](https://github.com/Gustavoand39/Lenguajes-de-interfaz/wiki/Tema-II:-Pr%C3%A1cticas#pr%C3%A1ctica-no-9---rotaci%C3%B3n-a-la-izquierda)
-* [💻 Práctica No. 10 - Rotación a la derecha](https://github.com/Gustavoand39/Lenguajes-de-interfaz/wiki/Tema-II:-Pr%C3%A1cticas#pr%C3%A1ctica-no-6---divisi%C3%B3n-en-ensamblador)
+* [💻 Práctica No. 10 - Rotación a la derecha](https://github.com/Gustavoand39/Lenguajes-de-interfaz/wiki/Tema-II:-Pr%C3%A1cticas#pr%C3%A1ctica-no-10---rotaci%C3%B3n-a-la-derecha)
 
 # Tema 3 - Modularización
 
