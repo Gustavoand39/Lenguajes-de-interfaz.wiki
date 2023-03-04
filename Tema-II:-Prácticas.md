@@ -427,7 +427,7 @@ Se ejecutarán instrucciones vistas en prácticas pasadas, donde en esta ocasió
 
 ### Resultados
 
-Se obtiene la impresión que habíamos previsto desde un comienzo, en consola se muestra un 4, resultado del desplazamiento del registro ebx que contenía el valor de 8 hacia la izquierda en un byte.
+Se obtiene la impresión que habíamos previsto desde un comienzo, en consola se muestra un 4, resultado del desplazamiento del registro ebx que contenía el valor de 8 hacia la derecha en un byte.
 <p align="center">
   <img src="https://user-images.githubusercontent.com/111763968/222864002-a80c0aa3-0a13-4961-9394-62687b5cb194.png" width="1000">
 </p>
