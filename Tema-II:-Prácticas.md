@@ -495,7 +495,7 @@ En esta práctica se muestra el funcionamiento de la instrucción de rotación, 
 Comprender el funcionamiento de la instrucción de rotación. Aplicando conocimientos pasados para reforzar y comprender dichos conocimientos y, adquiriendo otros nuevos.
 
 ### Introducción
-Se ejecutarán varias instrucciones vistas en prácticas pasadas, donde en esta ocasión se tratará de rotar un byte hacia la izquierda que tiene un valor inicial utilizando la instrucción "rol", dicho resultado final será impreso a través de consola para conocer el efecto que tuvo dicha rotación.
+Se ejecutarán varias instrucciones vistas en prácticas pasadas, donde en esta ocasión se tratará de rotar un byte hacia la derecha que tiene un valor inicial utilizando la instrucción "ror", dicho resultado final será impreso a través de consola para conocer el efecto que tuvo dicha rotación.
 
 ### Metodología
 <br>
@@ -507,7 +507,7 @@ Se ejecutarán varias instrucciones vistas en prácticas pasadas, donde en esta 
 
 * En la sección ".data" se definen tres cadenas de caracteres: "Titulo de la práctica", "El mensaje del resultado" y el salto de línea con su retorno de carro.
 * En la siguiente sección se reserva un byte para almacenar el resultado de la rotación.
-* Se realiza la rotación a la derecha de un byte que contiene el valor inicial de 128 utilizando la instrucción de "rol bl, 1".
+* Se realiza la rotación a la derecha de un byte que contiene el valor inicial de 128 utilizando la instrucción de "ror bl, 1".
 * Se suma un 48 al resultado obtenido para obtener su equivalente en ASCII.
 * Se muestran los tres mensajes definidos al comienzo:
     * El título de la práctica.
