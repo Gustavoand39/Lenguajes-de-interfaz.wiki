@@ -365,6 +365,7 @@ Comprender el funcionamiento de la instrucción de desplazamiento, ya sea a la d
 
 ### Introducción
 Se ejecutarán instrucciones vistas en prácticas pasadas, donde en esta ocasión se tratará de mover un bit n cantidad de veces hacia un lateral, donde se reflejará un resultado diferente al inicial para mostrar los cambios que puede provocar en el mismo.
+
 En cuanto a la instrucción "shl" (shift left), es una operación aritmética que desplaza los bits de un operando hacia la izquierda y rellena los bits vacíos con ceros.
 
 ### Metodología
@@ -408,6 +409,7 @@ Comprender el funcionamiento de la instrucción de desplazamiento, ya sea a la d
 
 ### Introducción
 Se ejecutarán instrucciones vistas en prácticas pasadas, donde en esta ocasión se tratará de mover un bit n cantidad de veces hacia un lateral, donde se reflejará un resultado diferente al inicial para mostrar los cambios que puede provocar en el mismo.
+
 La instrucción "shr" (shift right), es una operación aritmética que desplaza los bits de un operando hacia la derecha y rellena los bits vacíos con ceros o unos, dependiendo del valor del bit más significativo antes del desplazamiento.
 
 ### Metodología
@@ -453,6 +455,7 @@ Comprender el funcionamiento de la instrucción de rotación. Aplicando conocimi
 
 ### Introducción
 Se ejecutarán varias instrucciones vistas en prácticas pasadas, donde en esta ocasión se tratará de rotar un byte hacia la izquierda que tiene un valor inicial utilizando la instrucción "rol", dicho resultado final será impreso a través de consola para conocer el efecto que tuvo dicha rotación.
+
 La instrucción "rol" (rotate left), es una operación aritmética que desplaza los bits de un operando hacia la izquierda y traslada el bit más significativo al bit menos significativo. Si se produce un acarreo (carry), el bit menos significativo se establece en 1, de lo contrario se establece en 0.
 
 ### Metodología
@@ -499,6 +502,7 @@ Comprender el funcionamiento de la instrucción de rotación. Aplicando conocimi
 
 ### Introducción
 Se ejecutarán varias instrucciones vistas en prácticas pasadas, donde en esta ocasión se tratará de rotar un byte hacia la derecha que tiene un valor inicial utilizando la instrucción "ror", dicho resultado final será impreso a través de consola para conocer el efecto que tuvo dicha rotación.
+
 La instrucción "ror" (rotate right), es una operación aritmética que desplaza los bits de un operando hacia la derecha y traslada el bit menos significativo al bit más significativo. Si se produce un acarreo (carry), el bit más significativo se establece en 1, de lo contrario se establece en 0.
 
 ### Metodología
