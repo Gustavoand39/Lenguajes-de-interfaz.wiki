@@ -112,7 +112,7 @@ Los saltos condicionales son los siguientes:
 # 2.6 Ciclos condicionales
 Dentro de la programación existen ocasiones en la que es necesario ejecutar una misma instrucción un cierto número de veces, el cual no siempre es conocido por el programador o puede cambiar durante la ejecución del programa, para lo que existen los ciclos condicionales, los cuales una vez se cumpla la condición que tienen establecida, dejaran de ejecutarse como ciclo y permitirán que el programa continúe con su flujo normal.
 
-En ensamblador no existen de forma predefinida estos ciclos, pero pueden crearse haciendo uso de los saltos incondicionales, generando ciclos que se repetirán hasta que se cumpla la condición definida por el programador.
+En ensamblador no existen de forma predefinida estos ciclos, pero pueden crearse haciendo uso de los saltos incondicionales, generando ciclos que se repetirán hasta que se cumpla la condición definida por el programador. El programador es responsable de crear la lógica para verificar la condición de ciclo y definir cuándo se debe salir del ciclo.
 
 **Por ejemplo:**
 <p align="center">
@@ -213,6 +213,15 @@ Divide un numero contenido en el acumulador entre el operando fuente, el cocient
   <img src="https://user-images.githubusercontent.com/111763968/221429955-6da8ec14-ad27-4350-9a92-56f03fecaae1.png" width="700">
 </p>
 
+
+Otras instrucciones podrían ser:
+
+```
+NEG: Esta instrucción permite cambiar el signo de un valor almacenado en un registro. Por ejemplo, "NEG BX" cambiará el signo del valor almacenado en el registro BX.
+
+AND, OR, XOR: Estas instrucciones permiten realizar operaciones lógicas sobre los valores almacenados en dos registros. "AND AX, BX" realizará una operación lógica "and" entre los valores almacenados en los registros AX y BX, y almacenará el resultado en el registro AX.
+```
+
 # 2.10 Manipulación de la pila
 La pila es un grupo de localidades de memoria que se reservan para contar con un espacio de almacenamiento temporal cuando el programa se está ejecutando.
 
@@ -231,6 +240,19 @@ Esta instrucción toma el último dato almacenado en la pila y lo carga al opera
 <p align="center">
   <img src="https://user-images.githubusercontent.com/111763968/221430627-5564dbe8-a5a6-43bb-a0db-3454b68cd6cc.png" width="700">
 </p>
+
+
+Otras instrucciones que se utilizan en la manipulación de la pila incluyen:
+
+```
+MOV ESP, EBP: mueve el puntero de la pila (ESP) al valor del registro EBP, lo que se utiliza a menudo al final de una función para deshacer los cambios realizados en la pila durante la función.
+
+ADD ESP, x: aumenta el puntero de la pila en un valor específico x, utilizado para liberar espacio en la pila después de una llamada de función o una asignación de memoria.
+
+SUB ESP, x: disminuye el puntero de la pila en un valor específico x, utilizado para reservar espacio en la pila para variables locales o registros temporales.
+
+LEA EAX, [ESP+x]: carga la dirección de memoria de un valor en la pila en el registro EAX, utilizado para acceder a los parámetros pasados a una función a través de la pila.
+```
 
 # 2.11 Obtención de cadena con representación decimal
 # 2.12 Instrucciones lógicas
