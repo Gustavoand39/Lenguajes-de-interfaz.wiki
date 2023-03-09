@@ -255,8 +255,136 @@ LEA EAX, [ESP+x]: carga la dirección de memoria de un valor en la pila en el re
 ```
 
 # 2.11 Obtención de cadena con representación decimal
+
 # 2.12 Instrucciones lógicas
+Ensamblador cuenta con un grupo de cuatro instrucciones lógicas a nivel de bit, las cuales con excepción de la primera requieren de dos operandos, estas son las siguientes instrucciones:
+
+### NOT
+La instrucción NOT o negación requiere un solo operando y su función es cambiar el estado de los bits del mismo, es decir, cambiar los ceros por unos y los unos por ceros.
+
+**Ejemplo:**
+
+Se aplica la negación al valor del registro ax.
+```
+NOT ax
+```
+
+### AND
+Esta instrucción también conocida como producto lógico requiere de dos operandos y su valor será igual a uno cuando los bits que se comparen ambos sean uno.
+
+**Ejemplo:**
+
+Se aplica el producto lógico a los valores de ax y bx.
+```
+AND ax,bx
+```
+
+### OR
+La instrucción OR también conocida como suma lógica requiere de dos operandos y su valor será uno si alguno de los bits que compara es uno.
+
+**Ejemplo:**
+
+Se aplica la suma lógica a los valores de ax y bx.
+```
+OR ax,bx
+```
+
+### XOR
+La instrucción XOR o suma lógica exclusiva requiere dos operandos, los cuales se comparan y el resultado obtenido es uno cuando uno de los bits es uno y el otro cero.
+
+**Ejemplo:**
+
+Se aplica la instrucción XOR a los valores de ax y bx.
+```
+XOR ax,bx
+```
+
 # 2.13 Desplazamiento y rotación
+Las instrucciones de desplazamiento son cuatro: shl, shr, sar y sal; y su objetivo es desplazar los bits de un operando un determinado número de posiciones a la izquierda o a la derecha. La estructura de los operandos manejados por estas instrucciones y su significado es idéntico para las cuatro instrucciones.
+
+### SHL (Shift Left = desplazamiento a la izquierda)
+Se desplazan a la izquierda los bits del operando destino tantas posiciones como indique el operando fuente. El desplazamiento de una posición se realiza de la siguiente forma: el bit de mayor peso del operando se desplaza al bit CF del registro de estado, el resto de los bits se desplazan una posición hacia la izquierda, y la posición de menor peso se rellena con un 0
+
+### SAL (Shift Arithmetic Left = desplazamiento aritmético a la izquierda)
+El objetivo de un desplazamiento aritmético a la izquierda es multiplicar un operando, interpretado con signo, por una potencia de 2.
+
+Para llevar a cabo este tipo de desplazamiento, hay que desplazar los bits del operando hacia la izquierda introduciendo ceros por su derecha.
+
+**📝Nota:** En realidad, este tipo de desplazamiento es idéntico al llevado a cabo por la instrucción shl; por tanto, sal y shl son de hecho la misma instrucción y se codifican con el mismo código máquina.
+
+### SHR (Shift Right = desplazamiento a la derecha) 
+
+La instrucción shr funciona de la misma forma que shl, pero desplazando los bits a la derecha en lugar de a la izquierda.
+
+### SAR (Shift Arithmetic Right = desplazamiento aritmético a la derecha)
+Esta instrucción desplaza los bits del operando destino a la derecha tantos bits como indique el operando fuente. Esta forma de funcionamiento es similar a la de la instrucción shr; sin embargo, ambas instrucciones se diferencian en que sar, en vez introducir ceros por la izquierda del operando, replica el bit de mayor peso (bit de signo) en cada desplazamiento.
+
 # 2.14 Obtención de una cadena con la representación hexadecimal
+La conversión entre numeración binaria y hexadecimal es sencilla. Lo primero que se hace para una conversión de un número binario a hexadecimal es dividirlo en grupos de 4 bits, empezando de derecha a izquierda. En caso de que el último grupo (el que quede más a la izquierda) sea menor de 4 bits se rellenan los faltantes con ceros. Tomando como ejemplo el número binario 101011 lo dividimos en grupos de 4 bits y nos queda: 
+
+```
+10    ;1011
+```
+
+Rellenando con ceros el último grupo (el de la izquierda): 
+
+```
+0010    ;1011
+```
+
+después tomamos cada grupo como un número independiente y consideramos su valor en decimal: 
+
+```
+0010 = 2    ;1011 = 11
+```
+
+Pero como no podemos representar este número hexadecimal como 211 porqué sería un error, tenemos que sustituir todos los valores mayores a 9 por su 
+respectiva representación en hexadecimal, con lo que obtenemos: 
+
+```
+2BH    ;(Donde la H representa la base hexadecimal)
+```
+
+Para convertir un número de hexadecimal a binario solo es necesario invertir estos pasos: se toma el primer dígito hexadecimal y se convierte a binario, y luego el segundo, y así sucesivamente hasta completar el número.
+
+<p align="center">
+  <img src="https://ittlenguajesdeinterfaz.files.wordpress.com/2018/11/capture1.png?w=660" width="600">
+</p>
+
 # 2.15 Captura y almacenamiento de datos numéricos
+Las variables numéricas son muy útiles en ensamblador de la misma forma que en otros lenguajes de programación, ya que permiten al programador hacer operaciones aritméticas con datos que se desconocen al momento de la compilación.
+
+La utilización de datos numéricos es similar a la de cadenas, con la diferencia de que en vez de declarar las variables como db, se declaran como dw, lo cual significa que son variables numéricas.
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/111763968/223906212-2f2d7e22-3f0e-4b4c-873c-93e123710ee1.png" width="600">
+</p>
+
 # 2.16 Operaciones básicas sobre archivos de disco
+Un archivo está identificado por un nombre y contiene datos en formato binario.En lenguajes de alto nivel existen funciones especializadas que permiten el manejo de archivos de forma directa, con instrucciones como crear, leer o escribir archivo. En ensamblador el manipular un archivo es más complejo pero también es posible. Hay dos formas diferentes de utilizar archivos en ensamblador, la primera y más antigua es mediante bloques de control de archivo o FCB por sus siglas en inglés. La segunda es mediante handles o canales de comunicación.
+
+### FCB (File Control Block)
+
+Permite tener un gran número de archivos abiertos  y crear volúmenes en dispositivos de almacenamiento. El manejo de archivos con FCB utiliza el servicio 0FH de la instrucción 21h para abrir un archivo.
+
+Ejemplo:
+
+```
+mov ah, 0FH                   →       Servicio para abrir un archivo.
+
+mov dx, OFFSET Archivo        →       Se carga la dirección del archivo a dx, ‘Archivo’ es una                                                                                     variable que contiene la dirección del archivo al que se desea acceder.
+
+Int 21h                       →       Se llama la interrupción 21h, la cual ejecutara el servicio 0FH.
+```
+
+### Handles
+
+Permite un manejo de errores más simple, utiliza la estructura de directorio del sistema operativo y es más sencillo para el programador. El manejo de archivos por Handles utiliza 3 servicios principales para ello:
+
+```
+3CH: Crea un nuevo archivo.
+
+40H: Escribe sobre un archivo existente.
+
+3EH: Cierra un archivo que se encuentre abierto.
+```
