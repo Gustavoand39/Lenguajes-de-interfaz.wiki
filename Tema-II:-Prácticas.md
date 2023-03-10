@@ -538,3 +538,58 @@ Con ayuda de esta práctica y de la anterior, queda mucho más claro cómo funci
 
 ### Referencias
 * 2.14 Desplazamiento y rotación. (2018, November 12). Lenguajes De Interfaz. https://ittlenguajesdeinterfaz.wordpress.com/2-14-desplazamiento-y-rotacion/
+
+# Práctica No. 11
+
+### Resumen
+El código permite al usuario ingresar un número y muestra en pantalla un mensaje que indica el número ingresado. Para ello, se definen variables para almacenar los mensajes y el número en la sección de datos. Luego, se utilizan llamadas al sistema para imprimir los mensajes y leer el número ingresado por el usuario.
+
+### Objetivo
+Crear un programa más completo que permita realizar cálculos matemáticos simples con los números ingresados por el usuario. 
+
+### Introducción
+El siguiente código es una implementación simple en lenguaje ensamblador que permitirá al usuario ingresar un número y mostrarlo en pantalla junto con un mensaje predefinido. El programa se ejecutará en la consola y utilizará llamadas al sistema para realizar operaciones de entrada y salida de datos.
+
+### Metodología
+<br>
+
+**Código**
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/111763968/224213879-cc526a2d-105e-43d9-a2f4-bdeb7bc55fec.png" width="600">
+</p>
+
+**Sección de datos**
+
+* **Msg1:** Es una cadena de caracteres que contiene el mensaje "Introducir un numero" y un carácter de nueva línea (representado por 10 en código ASCII).
+* **Msg1Len:** Es una constante que se define utilizando el operador equ. Esta constante almacena la longitud de la cadena Msg1.
+* **Msg2:** Es una cadena de caracteres que contiene el mensaje "El numero que ingresaste es: ".
+* **Msg2Len:** Es una constante que se define utilizando el operador equ. Esta constante almacena la longitud de la cadena Msg2.
+* **Msg3:** Es un carácter de nueva línea (representado por 10 en código ASCII).
+* **numero:** Es una variable que se utiliza para almacenar el número ingresado por el usuario.
+
+**Sección de texto**
+
+* El punto de entrada del programa es la etiqueta _start.
+* La primera instrucción mov eax, 4 carga el valor 4 en el registro eax, que indica que se va a realizar una llamada al sistema para imprimir un mensaje en la salida estándar.
+* La instrucción mov ebx, 1 carga el valor 1 en el registro ebx, que indica que se va a imprimir en la salida estándar (stdout).
+* La instrucción mov ecx, Msg1 carga la dirección de memoria de la cadena Msg1 en el registro ecx, que es el argumento que se pasa a la llamada al sistema.
+* La instrucción mov edx, Msg1Len carga el valor de la constante Msg1Len en el registro edx, que indica la longitud del mensaje a imprimir.
+* La instrucción int 0x80 realiza la llamada al sistema para imprimir el mensaje en la salida estándar.
+* Las siguientes instrucciones realizan lo mismo que las anteriores, pero para imprimir los mensajes Msg2 y Msg3 y el número ingresado por el usuario.
+
+Finalmente, las instrucciones mov eax, 1; mov ebx, 0; int 0x80 realizan una llamada al sistema para salir del programa, devolviendo el valor 0 al sistema operativo.
+
+### Resultados
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/111763968/224213734-0959d0ff-ec75-48cc-8679-ff5134fc3ea5.png" width="1000">
+</p>
+
+### Análisis
+En general, este código es una buena introducción a la forma en que se realizan operaciones de entrada y salida. Los resultados fueron excelentes y se logró imprimir el resultado en base al numero ingresado por el usuario en consola, pero se requiere una mayor atención para comenzar a comprender mejor estos programas más complejos.
+
+### Conclusiones
+El código muestra cómo leer un número ingresado por el usuario desde la consola. Para ello, se definen variables en la sección de datos para almacenar los mensajes y el número, y se utilizan llamadas al sistema para imprimirlos y leer el número ingresado por el usuario.
+
+Este código puede ser útil como base para programas más complejos que requieran entrada y salida de datos. Sin embargo, puede ser necesario dedicar más tiempo a su aprendizaje y desarrollo de habilidades en su uso.
+
+### Referencias
