@@ -539,7 +539,7 @@ Con ayuda de esta práctica y de la anterior, queda mucho más claro cómo funci
 ### Referencias
 * 2.14 Desplazamiento y rotación. (2018, November 12). Lenguajes De Interfaz. https://ittlenguajesdeinterfaz.wordpress.com/2-14-desplazamiento-y-rotacion/
 
-# Práctica No. 11
+# Práctica No. 11 - Entrada de datos en consola
 
 ### Resumen
 El código permite al usuario ingresar un número y muestra en pantalla un mensaje que indica el número ingresado. Para ello, se definen variables para almacenar los mensajes y el número en la sección de datos. Luego, se utilizan llamadas al sistema para imprimir los mensajes y leer el número ingresado por el usuario.
