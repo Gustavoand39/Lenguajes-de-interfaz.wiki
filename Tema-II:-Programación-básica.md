@@ -255,6 +255,30 @@ LEA EAX, [ESP+x]: carga la dirección de memoria de un valor en la pila en el re
 ```
 
 # 2.11 Obtención de cadena con representación decimal
+En este modo, los datos son proporcionados directamente como parte de la instrucción.
+Ejemplo:
+
+```
+Mov AX,34h ;
+Copia en AX el número 34h hexadecimal Mov CX,10 ;
+Copia en CX el número 10 en decimal
+.COMMENT
+Programa: PushPop.ASM
+Descripción: Este programa demuestra el uso de las instrucciones para el manejo de la pila, implementando la instrucción XCHG con Push y Pop
+MODEL tiny
+.CODE
+
+Inicio: ;Punto de entrada al programa
+Mov AX,5 ;AX=5
+Mov BX,10 ;BX=10
+Push AX ;Pila=5
+Mov AX,BX ;AX=10
+Pop BX ;BX=5
+Mov AX,4C00h ;Terminar programa y salir al DOS
+Int 21h ;
+END Inicio
+END
+```
 
 # 2.12 Instrucciones lógicas
 Ensamblador cuenta con un grupo de cuatro instrucciones lógicas a nivel de bit, las cuales con excepción de la primera requieren de dos operandos, estas son las siguientes instrucciones:
