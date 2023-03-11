@@ -593,3 +593,4 @@ El código muestra cómo leer un número ingresado por el usuario desde la conso
 Este código puede ser útil como base para programas más complejos que requieran entrada y salida de datos. Sin embargo, puede ser necesario dedicar más tiempo a su aprendizaje y desarrollo de habilidades en su uso.
 
 ### Referencias
+* No se usaron referencias
