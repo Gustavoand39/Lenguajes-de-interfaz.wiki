@@ -384,6 +384,24 @@ La utilización de datos numéricos es similar a la de cadenas, con la diferenci
   <img src="https://user-images.githubusercontent.com/111763968/223906212-2f2d7e22-3f0e-4b4c-873c-93e123710ee1.png" width="600">
 </p>
 
+Esta representación esta basada en la notación científica, esto es, representar un número en dos partes: su mantisa y su exponente. Poniendo como ejemplo el número 1234000, podemos representarlo como 1.123*10^6, en esta última notación el exponente nos indica el número de espacios que hay que mover el espacio hacia la derecha para obtener el resultado 
+original. 
+
+En caso de que el exponente fuera negativo nos estaría indicando el número de espacios que hay que recorrer el punto decimal hacia la izquierda para obtener el original. 
+
+### Proceso de creación de un programa 
+
+Para la creación de un programa es necesario seguir cinco pasos: diseño del algoritmo, codificación del mismo, su traducción a lenguaje máquina, la prueba del programa y la depuración.
+ 
+En la etapa de diseño se plantea el problema a resolver y se propone la mejor solución, creando diagramas esquemáticos útilizados para el mejor planteamiento de la solución. 
+
+La codificación del programa consiste en escribir el programa en algún lenguaje de programación; en este caso específico en ensamblador, tomando como base la solución propuesta en el paso anterior. 
+
+La traducción al lenguaje máquina es la creación del programa objeto, esto es, el programa escrito como una secuencia de ceros y unos que pueda ser interpretado 
+por el procesador. 
+
+La prueba del programa consiste en verificar que el programa funcione sin errores, o sea, que haga lo que tiene que hacer.
+
 # 2.16 Operaciones básicas sobre archivos de disco
 Un archivo está identificado por un nombre y contiene datos en formato binario.En lenguajes de alto nivel existen funciones especializadas que permiten el manejo de archivos de forma directa, con instrucciones como crear, leer o escribir archivo. En ensamblador el manipular un archivo es más complejo pero también es posible. Hay dos formas diferentes de utilizar archivos en ensamblador, la primera y más antigua es mediante bloques de control de archivo o FCB por sus siglas en inglés. La segunda es mediante handles o canales de comunicación.
 
