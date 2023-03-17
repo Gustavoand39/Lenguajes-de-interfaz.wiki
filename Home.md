@@ -15,7 +15,7 @@
 * [💻 Práctica No. 9 - Rotación a la izquierda](https://github.com/Gustavoand39/Lenguajes-de-interfaz/wiki/Tema-II:-Pr%C3%A1cticas#pr%C3%A1ctica-no-9---rotaci%C3%B3n-a-la-izquierda)
 * [💻 Práctica No. 10 - Rotación a la derecha](https://github.com/Gustavoand39/Lenguajes-de-interfaz/wiki/Tema-II:-Pr%C3%A1cticas#pr%C3%A1ctica-no-10---rotaci%C3%B3n-a-la-derecha)
 * [💻 Práctica No. 11 - Entrada de datos en consola](https://github.com/Gustavoand39/Lenguajes-de-interfaz/wiki/Tema-II:-Pr%C3%A1cticas#pr%C3%A1ctica-no-11---entrada-de-datos-en-consola)
-* [💻 Práctica No. 12 - Salto incondicional](https://github.com/Gustavoand39/Lenguajes-de-interfaz/wiki/Tema-II:-Pr%C3%A1cticas#pr%C3%A1ctica-no-12---salto-incondicional
+* [💻 Práctica No. 12 - Salto incondicional](https://github.com/Gustavoand39/Lenguajes-de-interfaz/wiki/Tema-II:-Pr%C3%A1cticas#pr%C3%A1ctica-no-12---salto-incondicional)
 * [💻 Práctica No. 13 - Salto condicional](https://github.com/Gustavoand39/Lenguajes-de-interfaz/wiki/Tema-II:-Pr%C3%A1cticas#pr%C3%A1ctica-no-13---salto-condicional)
 * [💻 Práctica No. 14 - División con entrada de datos](https://github.com/Gustavoand39/Lenguajes-de-interfaz/wiki/Tema-II:-Pr%C3%A1cticas#pr%C3%A1ctica-no-14---divisi%C3%B3n-con-entrada-de-datos)
 
