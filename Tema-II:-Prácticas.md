@@ -636,7 +636,7 @@ La práctica se realizó correctamente y se obtuvieron los resultados esperandos
 En este código, se muestra cómo utilizar la instrucción "jmp" para saltar a una etiqueta específica y continuar la ejecución del programa. Este código proporciona un buen ejemplo de cómo se pueden utilizar las instrucciones y las etiquetas en ensamblador para realizar tareas específicas en un programa como lo serían dichos saltos, y de esta manera vemos un primer vistazo a su uso.
 
 ### Referencias
-* 
+* NA
 
 # Práctica No. 13 - Salto condicional
 
@@ -684,9 +684,9 @@ Se analizó el funcionamiento de los saltos condicionales mostrando el efecto qu
 Este código es un ejemplo de cómo se pueden utilizar diferentes instrucciones y técnicas en ensamblador para desarrollar un programa sencillo, pero funcional y útil. Los saltos condicionales también son utilizados en este código para desviar el flujo del programa en caso de que ocurra una división por cero y de alguna manera evitarla. En conclusión, este código ilustra cómo se pueden aplicar diferentes técnicas de programación en ensamblador para desarrollar programas básicos y funcionales.
 
 ### Referencias
-* 
+* NA
 
-# Práctica No. 14 - 
+# Práctica No. 14 - División con entrada de datos
 
 ### Resumen
 Esta práctica es un pequeño programa en lenguaje ensamblador que muestra cómo solicitar al usuario un dividendo, realizar una división y mostrar el resultado. Si el divisor es cero, el programa muestra un mensaje de error. El código utiliza varias llamadas al sistema para interactuar con el usuario y realizar las operaciones aritméticas necesarias para llevar a cabo la operación matemática.
@@ -730,4 +730,4 @@ Este programa es útil para comprender cómo funcionan las llamadas al sistema y
 Este programa es un buen ejemplo de cómo el ensamblador puede ser utilizado para interactuar directamente con la CPU y el sistema operativo.
 
 ### Referencias
-* 
+* NA
