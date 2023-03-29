@@ -20,5 +20,9 @@
 * [💻 Práctica No. 14 - División con entrada de datos](https://github.com/Gustavoand39/Lenguajes-de-interfaz/wiki/Tema-II:-Pr%C3%A1cticas#pr%C3%A1ctica-no-14---divisi%C3%B3n-con-entrada-de-datos)
 
 # Tema 3 - Modularización
+* [📒 Apuntes](https://github.com/Gustavoand39/Lenguajes-de-interfaz/wiki/Tema-III:-Modularizaci%C3%B3n)
+* [💻 Práctica No. 1 - Operación lógica AND](https://github.com/Gustavoand39/Lenguajes-de-interfaz/wiki/Tema-III:-Pr%C3%A1cticas#pr%C3%A1ctica-no-1---operaci%C3%B3n-l%C3%B3gica-and)
+* [💻 Práctica No. 2 - Operación lógica OR](https://github.com/Gustavoand39/Lenguajes-de-interfaz/wiki/Tema-III:-Pr%C3%A1cticas#pr%C3%A1ctica-no-2---operaci%C3%B3n-l%C3%B3gica-or)
+* [💻 Práctica No. 3 - Par o impar](https://github.com/Gustavoand39/Lenguajes-de-interfaz/wiki/Tema-III:-Pr%C3%A1cticas#pr%C3%A1ctica-no-3---par-o-impar)
 
 # Tema 4 - Programación de dispositivos
