@@ -38,7 +38,7 @@ Este programa realiza la operación AND entre los valores 2 y 1, y luego imprime
 </p>
 
 ### Análisis
-EL resultado se obtuvo sin dificultades. De esta manera vemos que con los conocimientos adquiridos hasta el momento, han sido de gran ayuda para entender cada vez más los siguientes problemas que se nos presenten.
+El resultado se obtuvo sin dificultades. De esta manera vemos que con los conocimientos adquiridos hasta el momento, han sido de gran ayuda para entender cada vez más los siguientes problemas que se nos presenten.
 
 ### Conclusiones
 En conclusión, el código presentado es un ejemplo básico de cómo se puede escribir un programa en lenguaje ensamblador para realizar una operación lógica y mostrar el resultado por pantalla. Una práctica sencilla de comprender sin tener que analizarla a profundidad para llegar a los resultados esperados.
@@ -126,6 +126,96 @@ En esta práctica hacemos uso de conocimientos pasados y recientes para resolver
 
 ### Conclusiones
 En conclusión, el programa verifica si un número es par o impar y muestra el resultado por pantalla utilizando operaciones lógicas es un ejemplo práctico de cómo se pueden utilizar estas operaciones para resolver ciertos problemas. El código demuestra cómo se puede utilizar la operación lógica AND para verificar si un número es par o impar, y luego utiliza la instrucción JZ (Jump if Zero) para saltar a diferentes etiquetas según el resultado obtenido.
+
+### Referencias
+* NA
+
+# Práctica No. 4 - If
+
+### Resumen
+Este código es un programa que realiza una comparación entre dos números y luego imprime un resultado en la consola. El programa utiliza las instrucciones básicas de ensamblador, como mov, cmp, jz, jnz, e int 0x80, para llevar a cabo estas operaciones. 
+
+### Objetivo
+Conocer y aplicar las estructuras de control en lenguaje ensamblador de manera similar a como sucedería en otros lenguajes de programación.
+
+### Introducción
+Las estructuras de control son herramientas fundamentales en la programación que permiten controlar el flujo de ejecución de un programa. Estas estructuras permiten tomar decisiones, repetir bloques de código y saltar a diferentes partes del programa en función de ciertas condiciones. En este caso, el tema tratará sobre la estructura de control "IF".
+
+### Metodología
+<br>
+
+**Código**
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/111763968/233521888-779256d0-9cfe-4782-b1e4-c2e37b0dc064.png" width="550">
+</p>
+
+A continuación se describe el código línea por línea:
+
+* Las primeras dos líneas definen una sección de datos no inicializados (.bss) y una variable llamada "resultado" de un byte de tamaño para almacenar el resultado de la comparación.
+* Las siguientes líneas definen la sección de texto y declara la etiqueta _start como el punto de entrada del programa.
+* Los comandos mov eax, 5 y mov ebx, 9 mueven los valores 5 y 9 a las variables eax y ebx, respectivamente.
+* La línea cmp eax, 6 compara el valor de eax con el valor 6.
+* Si eax es igual a 6, se salta a la etiqueta "funcionif" mediante la instrucción "jz funcionif". Si no es igual, salta a la etiqueta "funcionelse" mediante la instrucción "jnz funcionelse".
+* La etiqueta "funcionif" mueve el valor 1 a la variable ebx.
+* La etiqueta "funcionelse" mueve el valor 0 a la variable ebx.
+* La etiqueta salir agrega 48 al valor de ebx (para convertirlo en el código ASCII correspondiente al número) y mueve el valor de ebx a la variable resultado.
+* Las siguientes líneas utilizan la llamada al sistema int 0x80 para imprimir el valor de la variable resultado en la consola. Primero, mueven los valores 4 y 1 a eax y ebx, respectivamente (que indican que el sistema operativo debe escribir en la consola). Luego, mueven el valor de resultado a ecx y el valor 1 a edx (que indican la longitud de los datos a escribir y que solo se escribirá 1 byte).
+* Finalmente, se utiliza la llamada al sistema int 0x80 nuevamente para salir del programa. eax se establece en 1 para indicar que el programa se está cerrando y ebx se establece en 0 para indicar que no se produjo un error.
+
+### Resultados
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/111763968/233521595-e2b03a97-6630-4af0-875d-0b8f49619c95.png" width="1000">
+</p>
+
+### Análisis
+Aplicar los conocimientos para resolver esta pequeña problematica fue muy sencilla, logrando cumplir el objetivo y obteniendo los resultados esperados satisfactoriamente.
+
+### Conclusiones
+Este programa demuestra cómo se pueden utilizar las instrucciones básicas de ensamblador para realizar operaciones aritméticas simples y comenzar a utilizar "estructuras de control" en este tipo de lenguaje. Si bien este programa es simple, sirve como un buen ejemplo de cómo se pueden utilizar las herramientas de programación de bajo nivel para lograr tareas específicas y cómo se pueden utilizar estas habilidades para programar aplicaciones de sistemas operativos de bajo nivel.
+
+### Referencias
+* NA
+
+# Práctica No. 5 - For
+
+### Resumen
+Este código utiliza un bucle for para realizar operaciones aritméticas y luego imprimir el resultado en la consola. El programa utiliza instrucciones como mov, and, sub y add, junto con llamadas al sistema, para realizar estas operaciones y al finalizar obtener una suma.
+
+### Objetivo
+Conocer y aplicar las estructuras de control en lenguaje ensamblador de manera similar a como sucedería en otros lenguajes de programación.
+
+### Introducción
+Las estructuras de control son herramientas fundamentales en la programación que permiten controlar el flujo de ejecución de un programa. Estas estructuras permiten tomar decisiones, repetir bloques de código y saltar a diferentes partes del programa en función de ciertas condiciones. En este caso, el tema tratará sobre la estructura de control "For".
+
+### Metodología
+<br>
+
+**Código**
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/111763968/233523310-c40a7a12-5252-47a4-b703-7cebf478c8bb.png" width="550">
+</p>
+
+A continuación se detalla el funcionamiento del código:
+
+* En primer lugar, el programa define una sección de datos y declara una variable llamada "resultado".
+* Se define una sección de texto y declara una etiqueta _start como el punto de entrada del programa.
+* El programa comienza moviendo el valor 3 a la variable ecx, y luego mueve los valores 0 y 3 a las variables eax y ebx, respectivamente.
+* A continuación, el programa entra en un bucle for, que realiza varias operaciones aritméticas con los valores de ecx y ebx. Esto con la finalidad de sumar solamente los número impares (1 y 3).
+    * El bucle comprueba si ecx y ebx tienen algún bit en común utilizando la operación and, y si es así, resta 2 de ebx.
+    * Luego, el bucle agrega el valor de ecx a eax, y utiliza la instrucción loop para repetir el bucle hasta que ecx se vuelve cero.
+* Después de salir del bucle, el programa agrega el valor ASCII correspondiente a eax, lo mueve a la variable resultado, y lo imprime en la consola utilizando una llamada al sistema int 0x80.
+* Finalmente, el programa sale mediante otra llamada al sistema int 0x80.
+
+### Resultados
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/111763968/233521691-55368e24-a36f-49bb-883c-4df3442e7661.png" width="1000">
+</p>
+
+### Análisis
+Conocer más acerca de este tema resulta sencillo en la teoría y en la práctica, por lo que, los resultados esperados y obtenidos fueron exitosos.
+
+### Conclusiones
+En conclusión, el código proporciona una forma eficiente de realizar operaciones aritméticas y controlar el flujo de ejecución mediante estructuras de control como los bucles for. Aunque puede ser difícil de leer y entender para los programadores no familiarizados con el lenguaje ensamblador, proporciona un mayor control sobre el hardware y la memoria del sistema, lo que lo hace útil en aplicaciones de bajo nivel y de alto rendimiento. Con nuestro conocimiento adquirido hasta el momento, es suficiente para entender este tema sin mucha complicación.
 
 ### Referencias
 * NA
