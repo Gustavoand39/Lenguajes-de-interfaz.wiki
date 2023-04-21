@@ -24,5 +24,7 @@
 * [💻 Práctica No. 1 - Operación lógica AND](https://github.com/Gustavoand39/Lenguajes-de-interfaz/wiki/Tema-III:-Pr%C3%A1cticas#pr%C3%A1ctica-no-1---operaci%C3%B3n-l%C3%B3gica-and)
 * [💻 Práctica No. 2 - Operación lógica OR](https://github.com/Gustavoand39/Lenguajes-de-interfaz/wiki/Tema-III:-Pr%C3%A1cticas#pr%C3%A1ctica-no-2---operaci%C3%B3n-l%C3%B3gica-or)
 * [💻 Práctica No. 3 - Par o impar](https://github.com/Gustavoand39/Lenguajes-de-interfaz/wiki/Tema-III:-Pr%C3%A1cticas#pr%C3%A1ctica-no-3---par-o-impar)
+* [💻 Práctica No. 4 - If](https://github.com/Gustavoand39/Lenguajes-de-interfaz/wiki/Tema-III:-Pr%C3%A1cticas#pr%C3%A1ctica-no-4---if)
+* [💻 Práctica No. 5 - For](https://github.com/Gustavoand39/Lenguajes-de-interfaz/wiki/Tema-III:-Pr%C3%A1cticas#pr%C3%A1ctica-no-5---for)
 
 # Tema 4 - Programación de dispositivos
