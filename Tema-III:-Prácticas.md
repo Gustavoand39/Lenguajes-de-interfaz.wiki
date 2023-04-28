@@ -219,3 +219,89 @@ En conclusión, el código proporciona una forma eficiente de realizar operacion
 
 ### Referencias
 * NA
+
+# Práctica No. 6 - Procedimiento
+
+### Resumen
+En esta práctica se verá el funcionamiento de los procedimientos en ensamblador, realizando la impresión de un mensaje para notar su influencia en el flujo de ejecución del código y cómo puede ayudarnos a reutilizar código o evitar tener que escribir código repetitivo.
+
+### Objetivo
+Conocer el funcionamiento de los Procedimientos en NASM y aplicarlos en la resolución de una problemática.
+
+### Introducción
+Los procedimientos son bloques de código que realizan una tarea específica y se utilizan para estructurar programas más grandes en secciones más manejables y reutilizables. Son útiles para hacer que los programas sean más modulares y fáciles de mantener, ya que se pueden definir una vez y reutilizar en diferentes partes del programa. Además, los procedimientos permiten que el código sea más legible, ya que los bloques de código repetitivos se pueden encapsular en procedimientos con nombres descriptivos.
+
+### Metodología
+<br>
+
+**Código**
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/111763968/235034888-8ea16afd-8d2e-4c3b-ba9a-30937efa56a5.png" width="550">
+</p>
+
+* Primero, en la sección .data, se definen dos mensajes msg1 y msg2.
+    * Cada mensaje está seguido por los caracteres 0xA y 0xD, que representan los caracteres de nueva línea y de retorno de carro respectivamente.
+    * El byte final de cada mensaje se establece en cero (0) para indicar el final del mensaje.
+* La longitud de cada mensaje se calcula utilizando la directiva equ y la etiqueta $, que representa la dirección actual en la que se encuentra el ensamblador.
+* En la sección .text, se define la etiqueta "imprime" que contiene la llamada al sistema write para imprimir en la consola. La llamada al sistema write se realiza mediante la interrupción 0x80 del kernel de Linux.
+    * La instrucción "ret" devuelve el control al llamador, es decir, cuando es llamado se ejecuta el bloque de código y regresa justo a donde fue llamado.
+* En la etiqueta _start, se carga la dirección de msg1 en el registro ecx y la longitud de msg1 en edx.
+* Luego se llama a la etiqueta imprime para imprimir el mensaje msg1.
+* Después, se carga el valor 1 en el registro eax, que indica la llamada al sistema exit. Se carga el valor 0 en el registro ebx y se realiza una interrupción 0x80 para salir del programa.
+
+### Resultados
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/111763968/235031086-f442ed94-6fe1-4b37-8693-eceb9c82c789.png" width="1000">
+</p>
+
+### Análisis
+Obtener el resultado final con el esperado fue sencillo, logrando imprimir un mensaje para dar muestra del funcionamiento de los Procedimientos en NASM.
+
+### Conclusiones
+El uso de procedimientos ofrece numerosas ventajas en términos de modularidad, legibilidad y reutilización del código. Los procedimientos permiten encapsular bloques de código repetitivos en una única función con un nombre descriptivo, lo que hace que el código sea más legible y fácil de mantener. Además, los procedimientos pueden ser definidos una vez y reutilizados en diferentes partes del programa, lo que ahorra tiempo y esfuerzo a la hora de programar.
+
+### Referencias
+* NA
+
+# Práctica No. 7 - Macro
+
+### Resumen
+Este código muestra cómo imprimir mensajes en la consola utilizando las llamadas al sistema proporcionadas por el sistema operativo. También se utiliza una macro definida por el usuario para simplificar la impresión de mensajes en la consola.
+
+### Objetivo
+Conocer y aplicar los Macros en NASM facilitando la impresión de mensajes.
+
+### Introducción
+Los macros son una característica importante en la programación en ensamblador que permite la definición de código reutilizable. Un macro es un conjunto de instrucciones que se pueden definir en una sola línea y que se pueden llamar múltiples veces en diferentes partes del programa. Se pueden utilizar para encapsular código repetitivo o para definir instrucciones personalizadas que no están incluidas en la lista de instrucciones nativas.
+
+### Metodología
+<br>
+
+**Código**
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/111763968/235036207-a7c63638-8c9c-4e18-85df-b0dcf65d05ba.png" width="550">
+</p>
+
+En este código, se define una macro "imprime" que simplifica la impresión de mensajes en la consola.
+
+* La macro toma dos argumentos: el primer argumento es el mensaje que se desea imprimir, y el segundo argumento es la longitud del mensaje.
+* La macro "imprime" utiliza la misma llamada al sistema write que hemos estado usando, pero se han simplificado las instrucciones.
+    * En lugar de tener que escribir las cuatro instrucciones de la llamada al sistema write cada vez que se quiere imprimir un mensaje, ahora se puede llamar a la macro imprime y pasar los argumentos necesarios.
+* La sección .data define dos mensajes (msg1 y msg2) y sus longitudes (len1 y len2).
+    * El salto de línea y retorno de carro se indican con los caracteres ASCII 10 y 13 respectivamente, que son códigos para estos caracteres en la tabla ASCII.
+* En la sección .text, se utiliza la macro "imprime" dos veces para imprimir los mensajes definidos en la sección .data. Para ello, se pasan ambos argumentos que son requeridos para que el macro pueda ejecutarse.
+* Después de imprimir los mensajes, el programa finaliza su ejecución de la misma manera que conocemos, utilizando la llamada al sistema exit.
+
+### Resultados
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/111763968/235031310-d9df1252-ffd5-4978-a597-e71832ba422d.png" width="1000">
+</p>
+
+### Análisis
+Los resultados fueron satisfactorios y se da cumplimiento al objetivo de la práctica.
+
+### Conclusiones
+Los macros son una herramienta muy útil que permiten simplificar la escritura de código y aumentar la legibilidad y mantenibilidad del mismo. Al definir una serie de instrucciones que se pueden llamar múltiples veces, los macros eliminan la necesidad de escribir código repetitivo y reducen la cantidad de líneas de código que deben ser escritas manualmente.
+
+### Referencias
+* How do i define macros in NASM x86. (n.d.). Stack Overflow. https://stackoverflow.com/questions/65935606/how-do-i-define-macros-in-nasm-x86
