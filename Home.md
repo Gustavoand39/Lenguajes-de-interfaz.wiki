@@ -26,5 +26,7 @@
 * [💻 Práctica No. 3 - Par o impar](https://github.com/Gustavoand39/Lenguajes-de-interfaz/wiki/Tema-III:-Pr%C3%A1cticas#pr%C3%A1ctica-no-3---par-o-impar)
 * [💻 Práctica No. 4 - If](https://github.com/Gustavoand39/Lenguajes-de-interfaz/wiki/Tema-III:-Pr%C3%A1cticas#pr%C3%A1ctica-no-4---if)
 * [💻 Práctica No. 5 - For](https://github.com/Gustavoand39/Lenguajes-de-interfaz/wiki/Tema-III:-Pr%C3%A1cticas#pr%C3%A1ctica-no-5---for)
+* [💻 Práctica No. 6 - Procedimiento](https://github.com/Gustavoand39/Lenguajes-de-interfaz/wiki/Tema-III:-Pr%C3%A1cticas#pr%C3%A1ctica-no-6---procedimiento)
+* [💻 Práctica No. 7 - Macro](https://github.com/Gustavoand39/Lenguajes-de-interfaz/wiki/Tema-III:-Pr%C3%A1cticas#pr%C3%A1ctica-no-7---macro)
 
 # Tema 4 - Programación de dispositivos
