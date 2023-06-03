@@ -1,4 +1,4 @@
-# Práctica No. 1 - Operación lógica AND
+# Práctica No. 1
 
 ### Resumen
 El programa en lenguaje ensamblador proporcionado tiene como objetivo principal imprimir texto en la salida estándar, aplicando formatos y colores específicos en la terminal. Utiliza una macro llamada "imprime" para configurar los registros necesarios y realizar las llamadas al sistema correspondientes a fin de imprimir el texto en pantalla. Además, se definen datos estáticos, como cadenas de texto y códigos de control de escape, que se utilizan para personalizar la apariencia del texto impreso. 
