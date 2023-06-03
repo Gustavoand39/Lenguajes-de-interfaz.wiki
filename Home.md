@@ -31,4 +31,4 @@
 
 # Tema 4 - Programación de dispositivos
 * [📒 Apuntes](https://github.com/Gustavoand39/Lenguajes-de-interfaz/wiki/Tema-IV:-Programaci%C3%B3n-de-dispositivos)
-* [💻 Práctica No. 1 - ]()
+* [💻 Práctica No. 1](https://github.com/Gustavoand39/Lenguajes-de-interfaz/wiki/Tema-IV:-Pr%C3%A1cticas#pr%C3%A1ctica-no-1)
